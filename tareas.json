@@ -3,7 +3,7 @@
   "fuentes": {
     "R1DIC": "Reunión Seguimiento SEO, 1-dic-2026 (Edwin y Karen)",
     "R23NOV": "Reunión Seguimiento SEO, 23-nov-2026 (Edwin, Karen y Enrique)",
-    "LOT25": "Informe «Loterías: los siete ajustes», 25-nov-2026",
+    "LOT25": "Los siete ajustes de loterías, entregados el 5-nov y revisados el 25-nov-2026",
     "CIERRE": "Cierre de noviembre, 1-dic-2026",
     "NAV17": "Metadatos del especial de Navidad, 17-nov-2026",
     "CINE23": "Piloto de cine, brief del 23-nov-2026",
@@ -66,7 +66,8 @@
       "fuente": "R1DIC 21:17",
       "fecha_estado": "2026-12-01",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-12-01"
     },
     {
       "id": "C03",
@@ -78,19 +79,8 @@
       "fuente": "R1DIC 11:46 · 11:56",
       "fecha_estado": "2026-12-01",
       "limite": "",
-      "nota": "Mientras no se defina, las técnicas quedan como «Técnico, por asignar»."
-    },
-    {
-      "id": "C04",
-      "frente": "Coordinación",
-      "tarea": "Decirle a Alexandra que las consultas van por el grupo de la sección",
-      "tipo": "Editorial",
-      "responsable": "Edwin",
-      "estado": "Pendiente",
-      "fuente": "R1DIC 07:08",
-      "fecha_estado": "2026-12-01",
-      "limite": "",
-      "nota": ""
+      "nota": "Mientras no se defina, las técnicas quedan como «Técnico, por asignar».",
+      "pedido": "2026-12-01"
     },
     {
       "id": "C05",
@@ -102,19 +92,21 @@
       "fuente": "R23NOV 0:26",
       "fecha_estado": "2026-11-23",
       "limite": "",
-      "nota": "Al 23-nov no había respuesta. El equipo estaba concentrado en el rediseño."
+      "nota": "Al 23-nov no había respuesta. El equipo estaba concentrado en el rediseño.",
+      "pedido": "2026-11-23"
     },
     {
       "id": "C06",
       "frente": "Coordinación",
-      "tarea": "Precisar qué falta del tema de «la estructura» que Edwin quedó debiendo",
+      "tarea": "Precisar y enviar el entregable de «la estructura» que quedó pendiente",
       "tipo": "SEO",
       "responsable": "Edwin",
       "estado": "Por definir",
       "fuente": "R1DIC 17:27",
       "fecha_estado": "2026-12-01",
       "limite": "",
-      "nota": "En la transcripción no queda claro de qué estructura se habla. Edwin lo precisa."
+      "nota": "En la transcripción no queda claro de qué estructura se habla. Edwin lo precisa.",
+      "pedido": "2026-12-01"
     },
     {
       "id": "L01",
@@ -126,7 +118,8 @@
       "fuente": "LOT25 ajuste 1 · DOC10 · ACTA23OCT acuerdo 3 · SEG25 #1-4 y #12",
       "fecha_estado": "2026-12-02",
       "limite": "2026-12-12",
-      "nota": "Revisado el 2-dic en Sinuano Noche: título y descripción siguen iguales a los de octubre. El 25-nov quedó por etapas y midiendo: la estructura va en todas, los títulos con prueba."
+      "nota": "Revisado el 2-dic en Sinuano Noche: título y descripción siguen iguales a los de octubre. El 25-nov quedó por etapas y midiendo: la estructura va en todas, los títulos con prueba.",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L02",
@@ -138,7 +131,8 @@
       "fuente": "LOT25 ajuste 2",
       "fecha_estado": "2026-11-25",
       "limite": "",
-      "nota": "Las notas recientes ya traen la tabla, pero el seguimiento del 25-nov encontró notas de Samán de la Suerte sin el bloque y de Sinuano con sorteo y hora en blanco."
+      "nota": "Las notas recientes ya traen la tabla, pero el seguimiento del 25-nov encontró notas de Samán de la Suerte sin el bloque y de Sinuano con sorteo y hora en blanco.",
+      "pedido": "2026-11-05"
     },
     {
       "id": "L03",
@@ -150,7 +144,8 @@
       "fuente": "LOT25 ajuste 3",
       "fecha_estado": "2026-11-25",
       "limite": "2026-12-12",
-      "nota": "El H1 de las notas ya trae el sorteo correcto. Faltan 11 fijas con «Sorteo número» vacío (Boyacá, Manizales, Medellín, Risaralda, Santander, Cauca, Meta, Quindío, MiLoto, Motilón Noche y Extraordinario) y el «Sorteo 123» de la tabla. Regla: si no hay dato, la línea se oculta."
+      "nota": "El H1 de las notas ya trae el sorteo correcto. Faltan 11 fijas con «Sorteo número» vacío (Boyacá, Manizales, Medellín, Risaralda, Santander, Cauca, Meta, Quindío, MiLoto, Motilón Noche y Extraordinario) y el «Sorteo 123» de la tabla. Regla: si no hay dato, la línea se oculta.",
+      "pedido": "2026-11-05"
     },
     {
       "id": "L04",
@@ -162,7 +157,8 @@
       "fuente": "LOT25 ajuste 4",
       "fecha_estado": "2026-11-25",
       "limite": "2026-12-12",
-      "nota": "Incluye la serie de Cruz Roja de la nota del 24-nov y el premio de Bogotá que no coincide. El fondo es que los datos salgan de una sola fuente (pedido a Willy el 14-oct)."
+      "nota": "Incluye la serie de Cruz Roja de la nota del 24-nov y el premio de Bogotá que no coincide. El fondo es que los datos salgan de una sola fuente (pedido a Willy el 14-oct).",
+      "pedido": "2026-11-05"
     },
     {
       "id": "L05",
@@ -174,7 +170,8 @@
       "fuente": "LOT25 ajuste 5",
       "fecha_estado": "2026-11-25",
       "limite": "2026-12-12",
-      "nota": "Es el primero de la cola, junto con los sitemaps (L07)."
+      "nota": "Es el primero de la cola, junto con los sitemaps (L07).",
+      "pedido": "2026-11-05"
     },
     {
       "id": "L06",
@@ -186,7 +183,8 @@
       "fuente": "LOT25 ajuste 6",
       "fecha_estado": "2026-11-25",
       "limite": "2026-12-12",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-11-05"
     },
     {
       "id": "L07",
@@ -198,7 +196,8 @@
       "fuente": "LOT25 ajuste 7 · DOC11 · SEG25 #27, #28 y #32",
       "fecha_estado": "2026-12-02",
       "limite": "2026-12-12",
-      "nota": "Revisado el 2-dic: el sitemap de loterías solo trae notas; ninguna fija aparece. /rss/loterias/ ya responde: falta enviarlo en Search Console. Willy genera los archivos."
+      "nota": "Revisado el 2-dic: el sitemap de loterías solo trae notas; ninguna fija aparece. /rss/loterias/ ya responde: falta enviarlo en Search Console. Willy genera los archivos.",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L08",
@@ -210,19 +209,8 @@
       "fuente": "R23NOV 15:59 · IA4NOV",
       "fecha_estado": "2026-11-23",
       "limite": "2026-12-12",
-      "nota": "Orden pedido el 4-nov: Boyacá, Bogotá, Medellín, Cauca, Santander, Cruz Roja, Cundinamarca, Manizales, Valle, Risaralda, Quindío, Tolima, Meta y Huila. Medellín sigue sin pre-plantilla y sale a la hora del sorteo."
-    },
-    {
-      "id": "L09",
-      "frente": "Loterías",
-      "tarea": "Preguntar en el grupo técnico en qué van los cambios de loterías",
-      "tipo": "SEO",
-      "responsable": "Edwin",
-      "estado": "Pendiente",
-      "fuente": "R23NOV 6:50",
-      "fecha_estado": "2026-11-23",
-      "limite": "2026-12-04",
-      "nota": "La presentación del 23-nov pide todo antes del 12 de diciembre, por los sorteos de Navidad."
+      "nota": "Orden pedido el 4-nov: Boyacá, Bogotá, Medellín, Cauca, Santander, Cruz Roja, Cundinamarca, Manizales, Valle, Risaralda, Quindío, Tolima, Meta y Huila. Medellín sigue sin pre-plantilla y sale a la hora del sorteo.",
+      "pedido": "2026-11-04"
     },
     {
       "id": "N01",
@@ -234,7 +222,8 @@
       "fuente": "NAV17",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": "Revisado el 2-dic: la portada dice 2026, los días 7 y 8 ya traen fecha y Año Nuevo dice 2027. Ojo: el informe del 23-nov decía no tocar la descripción de la novena, y sí se cambió."
+      "nota": "Revisado el 2-dic: la portada dice 2026, los días 7 y 8 ya traen fecha y Año Nuevo dice 2027. Ojo: el informe del 23-nov decía no tocar la descripción de la novena, y sí se cambió.",
+      "pedido": "2026-11-17"
     },
     {
       "id": "N02",
@@ -246,7 +235,8 @@
       "fuente": "NAV17",
       "fecha_estado": "2026-12-02",
       "limite": "2026-12-10",
-      "nota": "Revisado el 2-dic: la página sigue con «Villancicos y canciones de Navidad en Colombia»."
+      "nota": "Revisado el 2-dic: la página sigue con «Villancicos y canciones de Navidad en Colombia».",
+      "pedido": "2026-11-17"
     },
     {
       "id": "N03",
@@ -258,7 +248,8 @@
       "fuente": "CIERRE",
       "fecha_estado": "2026-12-01",
       "limite": "2026-12-06",
-      "nota": "Velitas es el 7 de diciembre."
+      "nota": "Velitas es el 7 de diciembre.",
+      "pedido": "2026-12-01"
     },
     {
       "id": "N04",
@@ -270,19 +261,8 @@
       "fuente": "CIERRE",
       "fecha_estado": "2026-12-02",
       "limite": "2026-12-10",
-      "nota": "Revisado el 2-dic: /sitemaps/navidad/sitemap.xml da 404."
-    },
-    {
-      "id": "N05",
-      "frente": "Navidad",
-      "tarea": "Decidir si el título de la Novena lleva el año",
-      "tipo": "SEO",
-      "responsable": "Edwin",
-      "estado": "Por definir",
-      "fuente": "CIERRE · NAV17",
-      "fecha_estado": "2026-12-01",
-      "limite": "",
-      "nota": "Tres documentos dicen que la novena no se toca (calendario del 21-oct, metadatos del 17-nov e informe del 23-nov). Solo el cierre del 1-dic lo deja como pendiente. Edwin confirma."
+      "nota": "Revisado el 2-dic: /sitemaps/navidad/sitemap.xml da 404.",
+      "pedido": "2026-12-01"
     },
     {
       "id": "N06",
@@ -294,7 +274,8 @@
       "fuente": "R1DIC 21:35 · 22:12",
       "fecha_estado": "2026-12-01",
       "limite": "2026-12-04",
-      "nota": "Karen lo lleva a la reunión del viernes para definirlo."
+      "nota": "Karen lo lleva a la reunión del viernes para definirlo.",
+      "pedido": "2026-12-01"
     },
     {
       "id": "N07",
@@ -306,7 +287,8 @@
       "fuente": "R1DIC 33:13 · 38:27",
       "fecha_estado": "2026-12-01",
       "limite": "2026-12-03",
-      "nota": "Edwin la entrega y Karen la asigna. El informe del 23-nov las ubica en Turismo, con lugar, fecha, horario y cómo llegar, y suma «dónde rezar la novena» por ciudad. Una por semana en diciembre."
+      "nota": "Karen la asigna. El informe del 23-nov las ubica en Turismo, con lugar, fecha, horario y cómo llegar, y suma «dónde rezar la novena» por ciudad. Una por semana en diciembre.",
+      "pedido": "2026-12-01"
     },
     {
       "id": "N08",
@@ -318,7 +300,8 @@
       "fuente": "R1DIC 23:17",
       "fecha_estado": "2026-12-01",
       "limite": "2026-12-05",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-12-01"
     },
     {
       "id": "N09",
@@ -330,7 +313,8 @@
       "fuente": "R1DIC 37:21",
       "fecha_estado": "2026-12-01",
       "limite": "2026-12-04",
-      "nota": "El calendario del 21-oct pide además enlazar la novena desde la portada y desde las secciones a partir del 1-dic."
+      "nota": "El calendario del 21-oct pide además enlazar la novena desde la portada y desde las secciones a partir del 1-dic.",
+      "pedido": "2026-12-01"
     },
     {
       "id": "N10",
@@ -342,7 +326,8 @@
       "fuente": "R23NOV 1:15:15 · R1DIC 35:53",
       "fecha_estado": "2026-12-01",
       "limite": "",
-      "nota": "Quedó confirmado en la reunión: en la sección, con etiqueta y enlace."
+      "nota": "Quedó confirmado en la reunión: en la sección, con etiqueta y enlace.",
+      "pedido": "2026-11-23"
     },
     {
       "id": "K01",
@@ -354,19 +339,21 @@
       "fuente": "R1DIC 08:53 · 24:26",
       "fecha_estado": "2026-12-01",
       "limite": "",
-      "nota": "Willy dijo que había que arreglar el desorden y que se reunía con Edwin. No hay fecha. Edwin insiste."
+      "nota": "Willy dijo que había que arreglar el desorden y que se reunía con Edwin. No hay fecha. Edwin insiste.",
+      "pedido": "2026-12-01"
     },
     {
       "id": "K02",
       "frente": "Cine",
       "tarea": "Confirmar con desarrollo la fecha de arranque del piloto de cine",
       "tipo": "SEO",
-      "responsable": "Edwin",
+      "responsable": "Willy",
       "estado": "Esperando",
       "fuente": "CINE23 · CINE27",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": "El encargo se entregó el 26-nov (el PDF del piloto reemplaza el brief del 24-nov). Falta fecha. Depende de la reunión con Willy (K01)."
+      "nota": "El encargo se entregó el 26-nov (el PDF del piloto reemplaza el brief del 24-nov). Falta fecha. Depende de la reunión con Willy (K01).",
+      "pedido": "2026-11-23"
     },
     {
       "id": "K03",
@@ -378,7 +365,8 @@
       "fuente": "CINE23 · CINE27",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": "Revisado el 2-dic: las tres páginas siguen sin ninguna función con hora."
+      "nota": "Revisado el 2-dic: las tres páginas siguen sin ninguna función con hora.",
+      "pedido": "2026-11-23"
     },
     {
       "id": "I01",
@@ -390,19 +378,8 @@
       "fuente": "R23NOV 1:11:59",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": "Prometido el 23-nov. Es lo más atrasado de Edwin."
-    },
-    {
-      "id": "I02",
-      "frente": "Informes y datos",
-      "tarea": "Decidir la cuenta de servicio de Search Console para que el sitio de informes se actualice solo",
-      "tipo": "SEO",
-      "responsable": "Edwin",
-      "estado": "Por definir",
-      "fuente": "R23NOV",
-      "fecha_estado": "2026-11-23",
-      "limite": "",
-      "nota": ""
+      "nota": "Prometido el 23-nov. Es lo más atrasado de Edwin.",
+      "pedido": "2026-11-23"
     },
     {
       "id": "I03",
@@ -414,7 +391,8 @@
       "fuente": "R1DIC 23:57",
       "fecha_estado": "2026-12-01",
       "limite": "",
-      "nota": "Es una tarea de cada semana."
+      "nota": "Es una tarea de cada semana.",
+      "pedido": "2026-12-01"
     },
     {
       "id": "I04",
@@ -426,7 +404,8 @@
       "fuente": "R1DIC 31:02 · 31:09",
       "fecha_estado": "2026-12-01",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-12-01"
     },
     {
       "id": "I05",
@@ -438,7 +417,8 @@
       "fuente": "R1DIC 31:09 · R23NOV 24:38",
       "fecha_estado": "2026-12-01",
       "limite": "",
-      "nota": "Espera el export de Karen (I04)."
+      "nota": "Espera el export de Karen (I04).",
+      "pedido": "2026-11-23"
     },
     {
       "id": "I06",
@@ -450,19 +430,21 @@
       "fuente": "R1DIC 05:21 · 59:26",
       "fecha_estado": "2026-12-01",
       "limite": "",
-      "nota": "Karen confirmó que es tráfico de referencia natural: no hubo alianza con Opera ni con Apex. El informe de Apex pide además medirlo cada semana por sección."
+      "nota": "Karen confirmó que es tráfico de referencia natural: no hubo alianza con Opera ni con Apex. El informe de Apex pide además medirlo cada semana por sección.",
+      "pedido": "2026-12-01"
     },
     {
       "id": "I07",
       "frente": "Informes y datos",
-      "tarea": "Reunión de KPIs y metas por sección para 2027",
+      "tarea": "Enviar la propuesta de KPIs y metas por sección para 2027",
       "tipo": "SEO",
-      "responsable": "Edwin y Karen",
+      "responsable": "Edwin",
       "estado": "Pendiente",
       "fuente": "R1DIC 28:18",
       "fecha_estado": "2026-12-01",
       "limite": "2026-12-23",
-      "nota": "Antes del 4 de enero, cuando Karen sale de vacaciones. Incluye las elecciones regionales."
+      "nota": "Para verla con Karen antes del 4 de enero, cuando sale de vacaciones. Incluye las elecciones regionales.",
+      "pedido": "2026-12-01"
     },
     {
       "id": "E01",
@@ -474,7 +456,8 @@
       "fuente": "R1DIC 42:57",
       "fecha_estado": "2026-12-01",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-12-01"
     },
     {
       "id": "E02",
@@ -486,19 +469,21 @@
       "fuente": "R1DIC 51:59 · 59:26",
       "fecha_estado": "2026-12-01",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-12-01"
     },
     {
       "id": "E03",
       "frente": "Secciones",
-      "tarea": "Deportes: notas estadísticas de favoritos y «quién ganará», sin apuestas",
+      "tarea": "Enviar el planteamiento de notas estadísticas de favoritos y «quién ganará», sin apuestas",
       "tipo": "Editorial",
       "responsable": "Edwin",
       "estado": "Propuesta",
       "fuente": "R1DIC 49:39 · 51:10",
       "fecha_estado": "2026-12-01",
       "limite": "",
-      "nota": "Edwin plantea la idea por escrito y Karen la revisa."
+      "nota": "Karen lo revisa.",
+      "pedido": "2026-12-01"
     },
     {
       "id": "E04",
@@ -510,7 +495,8 @@
       "fuente": "R1DIC 41:00 · PLAN21OCT",
       "fecha_estado": "2026-12-01",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-21"
     },
     {
       "id": "E05",
@@ -522,7 +508,8 @@
       "fuente": "R1DIC 54:25",
       "fecha_estado": "2026-12-01",
       "limite": "",
-      "nota": "Se le recomendó a Alexandra."
+      "nota": "Se le recomendó a Alexandra.",
+      "pedido": "2026-12-01"
     },
     {
       "id": "E06",
@@ -534,19 +521,21 @@
       "fuente": "R1DIC 55:25",
       "fecha_estado": "2026-12-01",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-12-01"
     },
     {
       "id": "E07",
       "frente": "Gastronomía",
-      "tarea": "Gastronomía: comida típica de Navidad por región y comparaciones",
+      "tarea": "Enviar la propuesta de comida típica de Navidad por región y comparaciones",
       "tipo": "Editorial",
       "responsable": "Edwin",
       "estado": "Propuesta",
       "fuente": "R1DIC 56:27",
       "fecha_estado": "2026-12-01",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-12-01"
     },
     {
       "id": "E08",
@@ -558,7 +547,8 @@
       "fuente": "R23NOV 41:21 · PLAN21OCT gastronomía §5 y §8",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": "Revisado el 2-dic: chicha y natilla siguen con la plantilla vieja. Ojo: el informe del 23-nov dice no retitular las que ya tienen muchas búsquedas (chicha). Hay que decidir si la tanda va completa."
+      "nota": "Revisado el 2-dic: chicha y natilla siguen con la plantilla vieja. Ojo: el informe del 23-nov dice no retitular las que ya tienen muchas búsquedas (chicha). Hay que decidir si la tanda va completa.",
+      "pedido": "2026-10-21"
     },
     {
       "id": "E09",
@@ -570,7 +560,8 @@
       "fuente": "R1DIC 57:45",
       "fecha_estado": "2026-12-01",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-12-01"
     },
     {
       "id": "E10",
@@ -582,19 +573,21 @@
       "fuente": "R23NOV 34:07",
       "fecha_estado": "2026-11-23",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-11-23"
     },
     {
       "id": "E11",
       "frente": "Secciones",
-      "tarea": "Tecnología: plan de contenido estructurado para 2027",
+      "tarea": "Enviar el plan de contenido de Tecnología para 2027",
       "tipo": "SEO",
-      "responsable": "Edwin y Karen",
+      "responsable": "Edwin",
       "estado": "Propuesta",
       "fuente": "R1DIC 40:21 · 58:07",
       "fecha_estado": "2026-12-01",
       "limite": "",
-      "nota": "Va en la reunión de KPIs 2027 (I07)."
+      "nota": "Va con la propuesta de KPIs (I07).",
+      "pedido": "2026-12-01"
     },
     {
       "id": "L10",
@@ -606,7 +599,8 @@
       "fuente": "SEG25 #5 · LOT23 · DOC10",
       "fecha_estado": "2026-11-25",
       "limite": "2026-12-12",
-      "nota": "Ejemplo: /loterias/chontico-dia antes de la 1 p. m."
+      "nota": "Ejemplo: /loterias/chontico-dia antes de la 1 p. m.",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L11",
@@ -618,7 +612,8 @@
       "fuente": "SEG25 #6 · LOT23",
       "fecha_estado": "2026-11-25",
       "limite": "2026-12-12",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-11-23"
     },
     {
       "id": "L12",
@@ -630,7 +625,8 @@
       "fuente": "PLAN21OCT loterías §6",
       "fecha_estado": "2026-10-21",
       "limite": "",
-      "nota": "Prueba propuesta en Tolima, Valle, Meta, Manizales y Cauca."
+      "nota": "Prueba propuesta en Tolima, Valle, Meta, Manizales y Cauca.",
+      "pedido": "2026-10-21"
     },
     {
       "id": "L13",
@@ -642,7 +638,8 @@
       "fuente": "SEG25 #10 · DOC10",
       "fecha_estado": "2026-11-25",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L14",
@@ -654,7 +651,8 @@
       "fuente": "SEG25 #11 · DOC10",
       "fecha_estado": "2026-11-25",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L15",
@@ -666,7 +664,8 @@
       "fuente": "SEG25 #13 · DOC10",
       "fecha_estado": "2026-11-25",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L16",
@@ -678,7 +677,8 @@
       "fuente": "SEG25 #14 · DOC11",
       "fecha_estado": "2026-11-25",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L17",
@@ -690,7 +690,8 @@
       "fuente": "SEG25 #15 · ACTA23OCT",
       "fecha_estado": "2026-11-25",
       "limite": "",
-      "nota": "El 23-nov se dio por hecho en Medellín; el 25-nov salió que no. Se comprueba con curl."
+      "nota": "El 23-nov se dio por hecho en Medellín; el 25-nov salió que no. Se comprueba con curl.",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L18",
@@ -702,7 +703,8 @@
       "fuente": "SEG25 #16",
       "fecha_estado": "2026-11-25",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-11-25"
     },
     {
       "id": "L19",
@@ -714,7 +716,8 @@
       "fuente": "TEC14OCT · DOC10 · ACTA23OCT",
       "fecha_estado": "2026-10-23",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-14"
     },
     {
       "id": "L20",
@@ -726,7 +729,8 @@
       "fuente": "DOC10 · PLAN21OCT",
       "fecha_estado": "2026-10-23",
       "limite": "",
-      "nota": "Ejemplo: /loterias/loteria-de-bogota"
+      "nota": "Ejemplo: /loterias/loteria-de-bogota",
+      "pedido": "2026-10-21"
     },
     {
       "id": "L21",
@@ -738,19 +742,21 @@
       "fuente": "TEC14OCT · DOC10",
       "fecha_estado": "2026-10-23",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-14"
     },
     {
       "id": "L22",
       "frente": "Loterías",
-      "tarea": "Decidir qué se hace con la fija de la Lotería de Cúcuta, congelada desde enero de 2025",
+      "tarea": "Enviar la recomendación sobre la fija de la Lotería de Cúcuta, congelada desde enero de 2025",
       "tipo": "SEO",
       "responsable": "Edwin",
-      "estado": "Por definir",
+      "estado": "Pendiente",
       "fuente": "LOT25 · DOC10",
       "fecha_estado": "2026-11-25",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L23",
@@ -762,7 +768,8 @@
       "fuente": "DOC10",
       "fecha_estado": "2026-10-23",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L24",
@@ -774,7 +781,8 @@
       "fuente": "PLAN21OCT · DOC10",
       "fecha_estado": "2026-10-23",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-21"
     },
     {
       "id": "L25",
@@ -786,7 +794,8 @@
       "fuente": "DOC10 etapa 3 · LVN23",
       "fecha_estado": "2026-11-23",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L26",
@@ -798,19 +807,21 @@
       "fuente": "Informe de loterías 21-nov · NAV23",
       "fecha_estado": "2026-11-23",
       "limite": "2026-12-12",
-      "nota": "/loterias/sorteo-extraordinario--loteria-extra"
+      "nota": "/loterias/sorteo-extraordinario--loteria-extra",
+      "pedido": "2026-11-21"
     },
     {
       "id": "L27",
       "frente": "Loterías",
-      "tarea": "Comparar la ruta de navegación con la competencia y decidir",
+      "tarea": "Enviar la comparación de la ruta de navegación con la competencia",
       "tipo": "SEO",
       "responsable": "Edwin",
       "estado": "Pendiente",
       "fuente": "ACTA23OCT acuerdo 6 · SEG25 #17",
       "fecha_estado": "2026-11-25",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L28",
@@ -822,7 +833,8 @@
       "fuente": "SEG25 #21 · ACTA23OCT",
       "fecha_estado": "2026-11-25",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L29",
@@ -834,7 +846,8 @@
       "fuente": "SEG25 #22 · TEC14OCT",
       "fecha_estado": "2026-11-25",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-14"
     },
     {
       "id": "L30",
@@ -846,7 +859,8 @@
       "fuente": "SEG25 #25 · ACTA23OCT",
       "fecha_estado": "2026-11-25",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L31",
@@ -858,7 +872,8 @@
       "fuente": "TEC14OCT",
       "fecha_estado": "2026-10-23",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-14"
     },
     {
       "id": "L32",
@@ -870,7 +885,8 @@
       "fuente": "TEC14OCT",
       "fecha_estado": "2026-10-23",
       "limite": "",
-      "nota": "Prioridad baja."
+      "nota": "Prioridad baja.",
+      "pedido": "2026-10-14"
     },
     {
       "id": "L33",
@@ -882,7 +898,8 @@
       "fuente": "LOT23 · PLAN21OCT",
       "fecha_estado": "2026-11-23",
       "limite": "2026-12-12",
-      "nota": "Previa y resultado al minuto de la Lotería Extra y el Baloto de fin de año."
+      "nota": "Previa y resultado al minuto de la Lotería Extra y el Baloto de fin de año.",
+      "pedido": "2026-10-21"
     },
     {
       "id": "L34",
@@ -894,7 +911,8 @@
       "fuente": "Informe de loterías 21-nov",
       "fecha_estado": "2026-11-23",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-11-21"
     },
     {
       "id": "L35",
@@ -906,7 +924,8 @@
       "fuente": "Plan de loterías de octubre",
       "fecha_estado": "2026-10-23",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L36",
@@ -918,7 +937,8 @@
       "fuente": "ACTA23OCT · traspaso §10",
       "fecha_estado": "2026-10-23",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L37",
@@ -930,7 +950,8 @@
       "fuente": "SEG25 #29 · DOC11",
       "fecha_estado": "2026-11-25",
       "limite": "2026-12-12",
-      "nota": "El documento 11 lo pide dentro de /sitemap-news.xml, sin partirlo."
+      "nota": "El documento 11 lo pide dentro de /sitemap-news.xml, sin partirlo.",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L38",
@@ -942,7 +963,8 @@
       "fuente": "SEG25 #30 · DOC11",
       "fecha_estado": "2026-11-25",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L39",
@@ -954,7 +976,8 @@
       "fuente": "SEG25 #31 · DOC11",
       "fecha_estado": "2026-11-25",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L40",
@@ -966,7 +989,8 @@
       "fuente": "SEG25 #33 · DOC11",
       "fecha_estado": "2026-11-25",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L41",
@@ -978,7 +1002,8 @@
       "fuente": "SEG25 #34 · DOC11",
       "fecha_estado": "2026-11-25",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L42",
@@ -990,19 +1015,21 @@
       "fuente": "TEC14OCT",
       "fecha_estado": "2026-10-23",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-14"
     },
     {
       "id": "L43",
       "frente": "Loterías",
-      "tarea": "Enviar los RSS de actualidad, fútbol, entretenimiento y deportes si sale bien el de loterías",
+      "tarea": "Enviar en Search Console los RSS de actualidad, fútbol, entretenimiento y deportes si sale bien el de loterías",
       "tipo": "SEO",
-      "responsable": "Edwin",
+      "responsable": "Técnico, por asignar",
       "estado": "Esperando",
       "fuente": "DOC11",
       "fecha_estado": "2026-10-23",
       "limite": "",
-      "nota": "Depende de L07."
+      "nota": "Depende de L07.",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L44",
@@ -1014,7 +1041,8 @@
       "fuente": "ACTA23OCT",
       "fecha_estado": "2026-10-23",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L45",
@@ -1026,7 +1054,8 @@
       "fuente": "ACTA23OCT",
       "fecha_estado": "2026-10-23",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L46",
@@ -1038,7 +1067,8 @@
       "fuente": "ACTA23OCT",
       "fecha_estado": "2026-10-23",
       "limite": "",
-      "nota": "Estaba prometida para el 27-oct."
+      "nota": "Estaba prometida para el 27-oct.",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L47",
@@ -1050,7 +1080,8 @@
       "fuente": "ACTA23OCT",
       "fecha_estado": "2026-10-23",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L48",
@@ -1062,7 +1093,8 @@
       "fuente": "ACTA23OCT · plan de seguimiento",
       "fecha_estado": "2026-11-13",
       "limite": "",
-      "nota": "De esa lectura dependen la actualización de la mañana en Sinuano Noche y Astro Luna y ampliar la previa a más chances."
+      "nota": "De esa lectura dependen la actualización de la mañana en Sinuano Noche y Astro Luna y ampliar la previa a más chances.",
+      "pedido": "2026-10-23"
     },
     {
       "id": "L49",
@@ -1074,7 +1106,8 @@
       "fuente": "SEG25 #18-19",
       "fecha_estado": "2026-11-25",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-11-25"
     },
     {
       "id": "L50",
@@ -1086,19 +1119,21 @@
       "fuente": "LOT23",
       "fecha_estado": "2026-11-23",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-11-23"
     },
     {
       "id": "K04",
       "frente": "Cine",
       "tarea": "Decidir si los 63 pares ciudad y cartelera se unifican con 301",
       "tipo": "SEO",
-      "responsable": "Edwin y Karen",
+      "responsable": "Karen y Willy",
       "estado": "Por definir",
       "fuente": "CINE27 acción 7",
       "fecha_estado": "2026-11-27",
       "limite": "",
-      "nota": "La recomendación es unificarlos. Va antes de cambiar los títulos de las 60 ciudades restantes. Ejecuta desarrollo."
+      "nota": "Edwin ya envió la recomendación (unificarlos) el 27-nov. Va antes de cambiar los títulos de las 60 ciudades restantes. Ejecuta desarrollo.",
+      "pedido": "2026-11-26"
     },
     {
       "id": "K05",
@@ -1110,7 +1145,8 @@
       "fuente": "CINE23 tarea 3 · CINE27",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": "Revisado el 2-dic: /cine/cartelera/bogota-c3 sigue respondiendo 200."
+      "nota": "Revisado el 2-dic: /cine/cartelera/bogota-c3 sigue respondiendo 200.",
+      "pedido": "2026-11-23"
     },
     {
       "id": "K06",
@@ -1122,7 +1158,8 @@
       "fuente": "CINE23 tarea 2 · CINE27 acción 3",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": "Primero Bogotá, Cali y Medellín. Revisado el 2-dic: Bogotá sigue con «Teatros y salas de cine en Bogotá». Ojo: el texto exacto del título cambia entre documentos; vale el anexo del 27-nov."
+      "nota": "Primero Bogotá, Cali y Medellín. Revisado el 2-dic: Bogotá sigue con «Teatros y salas de cine en Bogotá». Ojo: el texto exacto del título cambia entre documentos; vale el anexo del 27-nov.",
+      "pedido": "2026-11-23"
     },
     {
       "id": "K07",
@@ -1134,19 +1171,21 @@
       "fuente": "CINE27 acción 6",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": "Revisado el 2-dic: /sitemaps/cine/sitemap_ciudades.xml da 404."
+      "nota": "Revisado el 2-dic: /sitemaps/cine/sitemap_ciudades.xml da 404.",
+      "pedido": "2026-11-26"
     },
     {
       "id": "K08",
       "frente": "Cine",
-      "tarea": "Pedir inspección de URL de las tres páginas del piloto después del cambio",
+      "tarea": "Pedir en Search Console la inspección de URL de las tres páginas del piloto después del cambio",
       "tipo": "SEO",
-      "responsable": "Edwin",
+      "responsable": "Técnico, por asignar",
       "estado": "Esperando",
       "fuente": "CINE23 §6",
       "fecha_estado": "2026-11-23",
       "limite": "",
-      "nota": "Depende de K03."
+      "nota": "Depende de K03.",
+      "pedido": "2026-11-23"
     },
     {
       "id": "K09",
@@ -1158,19 +1197,21 @@
       "fuente": "CINE23 · CINE27 acción 5",
       "fecha_estado": "2026-11-23",
       "limite": "",
-      "nota": "Arranca cuando el piloto esté en línea."
+      "nota": "Arranca cuando el piloto esté en línea.",
+      "pedido": "2026-11-23"
     },
     {
       "id": "K10",
       "frente": "Cine",
       "tarea": "Decidir en la semana 7 si el piloto se extiende a las 28 ciudades o se revierte",
       "tipo": "SEO",
-      "responsable": "Edwin y Karen",
+      "responsable": "Karen",
       "estado": "Esperando",
       "fuente": "CINE23",
       "fecha_estado": "2026-11-23",
       "limite": "",
-      "nota": ""
+      "nota": "Se decide con el informe de K09.",
+      "pedido": "2026-11-23"
     },
     {
       "id": "K11",
@@ -1182,7 +1223,8 @@
       "fuente": "CINE27 acción 5",
       "fecha_estado": "2026-11-27",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-11-26"
     },
     {
       "id": "K12",
@@ -1194,7 +1236,8 @@
       "fuente": "Documento estratégico de cine · LVN23 §4.3",
       "fecha_estado": "2026-11-24",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-11-23"
     },
     {
       "id": "K13",
@@ -1206,7 +1249,8 @@
       "fuente": "CINE23 tarea 4",
       "fecha_estado": "2026-11-23",
       "limite": "",
-      "nota": "Opcional, prioridad baja."
+      "nota": "Opcional, prioridad baja.",
+      "pedido": "2026-11-23"
     },
     {
       "id": "K14",
@@ -1218,7 +1262,8 @@
       "fuente": "Documento estratégico de cine",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": "Revisado el 2-dic: /cine/esto-es-un-invento-s3 redirige a la sala correcta."
+      "nota": "Revisado el 2-dic: /cine/esto-es-un-invento-s3 redirige a la sala correcta.",
+      "pedido": "2026-11-24"
     },
     {
       "id": "K15",
@@ -1230,7 +1275,8 @@
       "fuente": "CINE27 acciones 1 y 2",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": "El sitemap de teatros ya no trae salas de 2021. Queda una sin funciones (cinemania-bogota-s38). Falta confirmar si fue una decisión del equipo."
+      "nota": "El sitemap de teatros ya no trae salas de 2021. Queda una sin funciones (cinemania-bogota-s38). Falta confirmar si fue una decisión del equipo.",
+      "pedido": "2026-11-26"
     },
     {
       "id": "N11",
@@ -1242,7 +1288,8 @@
       "fuente": "NAV23 plan punto 3",
       "fecha_estado": "2026-11-23",
       "limite": "2026-12-15",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-11-23"
     },
     {
       "id": "N12",
@@ -1254,7 +1301,8 @@
       "fuente": "NAV23 plan punto 1",
       "fecha_estado": "2026-11-23",
       "limite": "2026-12-07",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-11-23"
     },
     {
       "id": "N13",
@@ -1266,7 +1314,8 @@
       "fuente": "NAV23 plan punto 6 · NAV17",
       "fecha_estado": "2026-11-23",
       "limite": "2026-12-24",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-11-17"
     },
     {
       "id": "G01",
@@ -1278,7 +1327,8 @@
       "fuente": "PLAN21OCT gastronomía §6",
       "fecha_estado": "2026-10-21",
       "limite": "",
-      "nota": "Chicha, manjar blanco, sancocho, rollo de pollo, ensalada navideña, muchacho relleno, natilla y buñuelos (paso 7)."
+      "nota": "Chicha, manjar blanco, sancocho, rollo de pollo, ensalada navideña, muchacho relleno, natilla y buñuelos (paso 7).",
+      "pedido": "2026-10-21"
     },
     {
       "id": "G02",
@@ -1290,7 +1340,8 @@
       "fuente": "PLAN21OCT gastronomía §7",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": "Revisado el 2-dic: el sitemap de gastronomía no trae ninguna receta."
+      "nota": "Revisado el 2-dic: el sitemap de gastronomía no trae ninguna receta.",
+      "pedido": "2026-10-21"
     },
     {
       "id": "G03",
@@ -1302,7 +1353,8 @@
       "fuente": "PLAN21OCT cronograma · GAS23 §9",
       "fecha_estado": "2026-11-23",
       "limite": "2026-12-16",
-      "nota": "Natilla, buñuelos, muchacho relleno, cuchuco, rollo de pollo y ensalada navideña."
+      "nota": "Natilla, buñuelos, muchacho relleno, cuchuco, rollo de pollo y ensalada navideña.",
+      "pedido": "2026-10-21"
     },
     {
       "id": "G04",
@@ -1314,7 +1366,8 @@
       "fuente": "PLAN21OCT cronograma",
       "fecha_estado": "2026-11-11",
       "limite": "",
-      "nota": "Arepa boyacense, empanadas de pipián, arroz con camarones y dónde comer mamona."
+      "nota": "Arepa boyacense, empanadas de pipián, arroz con camarones y dónde comer mamona.",
+      "pedido": "2026-10-21"
     },
     {
       "id": "G05",
@@ -1326,7 +1379,8 @@
       "fuente": "GAS23 §9",
       "fecha_estado": "2026-11-23",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-11-23"
     },
     {
       "id": "G06",
@@ -1338,19 +1392,21 @@
       "fuente": "GAS23 §9",
       "fecha_estado": "2026-11-23",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-11-23"
     },
     {
       "id": "G07",
       "frente": "Gastronomía",
       "tarea": "Decidir qué se hace con la receta de pizza margarita",
       "tipo": "SEO",
-      "responsable": "Edwin",
+      "responsable": "Karen",
       "estado": "Por definir",
       "fuente": "GAS23 §9",
       "fecha_estado": "2026-11-23",
       "limite": "",
-      "nota": ""
+      "nota": "La recomendación está en el informe de gastronomía del 23-nov.",
+      "pedido": "2026-11-23"
     },
     {
       "id": "G08",
@@ -1362,7 +1418,8 @@
       "fuente": "PLAN21OCT gastronomía §8",
       "fecha_estado": "2026-11-23",
       "limite": "2026-12-21",
-      "nota": "Depende de E08."
+      "nota": "Depende de E08.",
+      "pedido": "2026-10-21"
     },
     {
       "id": "A01",
@@ -1374,7 +1431,8 @@
       "fuente": "PYP · IA4NOV",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": "Willy ya la decidió el 9-nov. Revisado el 2-dic: las tres URL dan 404. Lleva tabla de reglas en el CMS, sitemap propio y enlaces desde Actualidad y la portada."
+      "nota": "Willy ya la decidió el 9-nov. Revisado el 2-dic: las tres URL dan 404. Lleva tabla de reglas en el CMS, sitemap propio y enlaces desde Actualidad y la portada.",
+      "pedido": "2026-11-01"
     },
     {
       "id": "A02",
@@ -1386,7 +1444,8 @@
       "fuente": "PYP",
       "fecha_estado": "2026-11-09",
       "limite": "",
-      "nota": "Actualidad mantiene la tabla y la revisa cada lunes."
+      "nota": "Actualidad mantiene la tabla y la revisa cada lunes.",
+      "pedido": "2026-11-01"
     },
     {
       "id": "A03",
@@ -1398,7 +1457,8 @@
       "fuente": "PYP",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": "Revisado el 2-dic: la nota de hoy salió a las 11 p. m. del día anterior y sin placas en la descripción."
+      "nota": "Revisado el 2-dic: la nota de hoy salió a las 11 p. m. del día anterior y sin placas en la descripción.",
+      "pedido": "2026-11-01"
     },
     {
       "id": "A04",
@@ -1410,7 +1470,8 @@
       "fuente": "PYP",
       "fecha_estado": "2026-11-09",
       "limite": "",
-      "nota": "Lo pidió Karen."
+      "nota": "Lo pidió Karen.",
+      "pedido": "2026-11-01"
     },
     {
       "id": "A05",
@@ -1422,7 +1483,8 @@
       "fuente": "PLAN21OCT actualidad",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-21"
     },
     {
       "id": "A06",
@@ -1434,7 +1496,8 @@
       "fuente": "PLAN21OCT actualidad",
       "fecha_estado": "2026-12-02",
       "limite": "2026-12-15",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-21"
     },
     {
       "id": "A07",
@@ -1446,7 +1509,8 @@
       "fuente": "PLAN21OCT actualidad",
       "fecha_estado": "2026-10-21",
       "limite": "2026-12-16",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-21"
     },
     {
       "id": "A08",
@@ -1458,7 +1522,8 @@
       "fuente": "PLAN21OCT actualidad",
       "fecha_estado": "2026-10-21",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-21"
     },
     {
       "id": "A09",
@@ -1470,7 +1535,8 @@
       "fuente": "IA4NOV",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-11-04"
     },
     {
       "id": "A10",
@@ -1482,19 +1548,21 @@
       "fuente": "IA4NOV",
       "fecha_estado": "2026-11-04",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-11-04"
     },
     {
       "id": "A11",
       "frente": "Actualidad y servicio",
       "tarea": "Reunión con periodistas sobre tablas útiles dentro de las notas",
       "tipo": "Editorial",
-      "responsable": "Edwin y Karen",
+      "responsable": "Karen",
       "estado": "Pendiente",
       "fuente": "IA4NOV",
       "fecha_estado": "2026-11-04",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-11-04"
     },
     {
       "id": "A12",
@@ -1506,7 +1574,8 @@
       "fuente": "IA4NOV",
       "fecha_estado": "2026-11-04",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-11-04"
     },
     {
       "id": "F01",
@@ -1518,7 +1587,8 @@
       "fuente": "SEP21",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": "Revisado el 2-dic: Conference lleva a la Champions y Europa League tiene dos URL."
+      "nota": "Revisado el 2-dic: Conference lleva a la Champions y Europa League tiene dos URL.",
+      "pedido": "2026-09-21"
     },
     {
       "id": "F02",
@@ -1530,7 +1600,8 @@
       "fuente": "SEP21 · IA4NOV",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-09-21"
     },
     {
       "id": "F03",
@@ -1542,7 +1613,8 @@
       "fuente": "SEP21",
       "fecha_estado": "2026-09-21",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-09-21"
     },
     {
       "id": "F04",
@@ -1554,7 +1626,8 @@
       "fuente": "PLAN21OCT fútbol",
       "fecha_estado": "2026-10-21",
       "limite": "2026-12-15",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-21"
     },
     {
       "id": "F05",
@@ -1566,19 +1639,21 @@
       "fuente": "SEP21",
       "fecha_estado": "2026-09-21",
       "limite": "",
-      "nota": "Karen aprueba y el mapa lo hacen desarrollo y Edwin. Depende de la fecha del rediseño."
+      "nota": "Karen aprueba y el mapa lo hacen desarrollo y Edwin. Depende de la fecha del rediseño.",
+      "pedido": "2026-09-21"
     },
     {
       "id": "F06",
       "frente": "Fútbol",
       "tarea": "Decidir si se relanza la prueba de Discover y Destacadas de fútbol",
       "tipo": "SEO",
-      "responsable": "Edwin",
+      "responsable": "Karen",
       "estado": "Por definir",
       "fuente": "PLAN21OCT fútbol",
       "fecha_estado": "2026-11-12",
       "limite": "",
-      "nota": "Terminó sin URLs registradas."
+      "nota": "Terminó sin URLs registradas.",
+      "pedido": "2026-10-21"
     },
     {
       "id": "H01",
@@ -1590,7 +1665,8 @@
       "fuente": "SEP21",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": "Revisado el 2-dic: Walter salió a las 6:41 y Niño Prodigio a las 7:33."
+      "nota": "Revisado el 2-dic: Walter salió a las 6:41 y Niño Prodigio a las 7:33.",
+      "pedido": "2026-09-21"
     },
     {
       "id": "H02",
@@ -1602,7 +1678,8 @@
       "fuente": "SEP21",
       "fecha_estado": "2026-09-21",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-09-21"
     },
     {
       "id": "H03",
@@ -1614,7 +1691,8 @@
       "fuente": "APEX",
       "fecha_estado": "2026-12-01",
       "limite": "",
-      "nota": "Sobre todo en Entretenimiento y videntes."
+      "nota": "Sobre todo en Entretenimiento y videntes.",
+      "pedido": "2026-12-01"
     },
     {
       "id": "H04",
@@ -1626,7 +1704,8 @@
       "fuente": "APEX",
       "fecha_estado": "2026-12-01",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-12-01"
     },
     {
       "id": "H05",
@@ -1638,7 +1717,8 @@
       "fuente": "PLAN21OCT calendario",
       "fecha_estado": "2026-10-21",
       "limite": "2026-12-17",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-10-21"
     },
     {
       "id": "X01",
@@ -1650,7 +1730,8 @@
       "fuente": "CORR5NOV §1",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": "Revisado el 2-dic: sigue en los tres."
+      "nota": "Revisado el 2-dic: sigue en los tres.",
+      "pedido": "2026-11-05"
     },
     {
       "id": "X02",
@@ -1662,7 +1743,8 @@
       "fuente": "CORR5NOV §2",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": "El H1 ya cambió; el title sigue igual."
+      "nota": "El H1 ya cambió; el title sigue igual.",
+      "pedido": "2026-11-05"
     },
     {
       "id": "X03",
@@ -1674,7 +1756,8 @@
       "fuente": "CORR5NOV §3",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-11-05"
     },
     {
       "id": "X04",
@@ -1686,7 +1769,8 @@
       "fuente": "CORR5NOV §0",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": ""
+      "nota": "",
+      "pedido": "2026-11-05"
     },
     {
       "id": "I08",
@@ -1698,7 +1782,8 @@
       "fuente": "SEP21",
       "fecha_estado": "2026-09-21",
       "limite": "",
-      "nota": "Con desarrollo."
+      "nota": "Con desarrollo.",
+      "pedido": "2026-09-21"
     },
     {
       "id": "I09",
@@ -1710,22 +1795,15 @@
       "fuente": "SEP21",
       "fecha_estado": "2026-09-21",
       "limite": "2026-12-10",
-      "nota": "Edwin marca y la redacción ejecuta."
-    },
-    {
-      "id": "I10",
-      "frente": "Informes y datos",
-      "tarea": "Anotar cada update de Google el día del anuncio y frenar cambios grandes en secciones de riesgo",
-      "tipo": "SEO",
-      "responsable": "Edwin",
-      "estado": "En curso",
-      "fuente": "SEP21",
-      "fecha_estado": "2026-12-01",
-      "limite": "",
-      "nota": ""
+      "nota": "Edwin marca y la redacción ejecuta.",
+      "pedido": "2026-09-21"
     }
   ],
   "descartados": [
+    {
+      "texto": "Ponerle el año al título de la Novena: no se toca, como dicen el calendario del 21-oct, los metadatos del 17-nov y el informe del 23-nov.",
+      "fuente": "NAV17 · NAV23"
+    },
     {
       "texto": "Reescribir las 238 páginas de sala de cine. Se reemplazó por el piloto de horarios.",
       "fuente": "Documento estratégico de cine"

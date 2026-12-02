@@ -14,7 +14,7 @@
     "Propuesta": "#eef0f3", "Por definir": "#eef0f3", "Hecho": "#ddf3e4", "Vencida": "#fde3e5"
   };
   const SEMAFORO = [
-    ["Hecho", VERDE], ["Avanza", AVANZA], ["Pendiente", NARANJA], ["Vencida", ROJO], ["Espera o por decidir", GRIS]
+    ["Hecho", VERDE], ["Avanza", AVANZA], ["Pendiente", NARANJA], ["Vencida o atrasada", ROJO], ["Espera o por decidir", GRIS]
   ];
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
@@ -36,8 +36,11 @@
     return `${f.getFullYear()}-${String(f.getMonth() + 1).padStart(2, "0")}-${String(f.getDate()).padStart(2, "0")}`;
   };
   const dias = (iso) => Math.round((Date.parse(iso) - Date.parse(hoyISO())) / 864e5);
+  const ATRASO = 14; // días desde que se pidió para que una tarea pendiente cuente como atrasada
   const vencida = (t) => t.estado !== "Hecho" && !!t.limite && dias(t.limite) < 0;
-  const semaforo = (t) => t.estado === "Hecho" ? "Hecho" : vencida(t) ? "Vencida"
+  const atrasada = (t) => t.estado === "Pendiente" && !!t.pedido && dias(t.pedido) < -ATRASO;
+  const enRojo = (t) => vencida(t) || atrasada(t);
+  const semaforo = (t) => t.estado === "Hecho" ? "Hecho" : enRojo(t) ? "Vencida o atrasada"
     : t.estado === "En curso" ? "Avanza" : t.estado === "Pendiente" ? "Pendiente" : "Espera o por decidir";
 
   // ---------- datos ----------
@@ -77,7 +80,7 @@
     const r = $("#f-resp").value, fr = $("#f-frente").value, ti = $("#f-tipo").value;
     const ocultar = $("#f-ocultar").checked;
     return datos.tareas.filter((t) =>
-      (!filtroEstado || (filtroEstado === "Vencida" ? vencida(t) : t.estado === filtroEstado)) &&
+      (!filtroEstado || (filtroEstado === "Vencida" ? enRojo(t) : t.estado === filtroEstado)) &&
       (!r || t.responsable === r) && (!fr || t.frente === fr) && (!ti || t.tipo === ti) &&
       (!ocultar || t.estado !== "Hecho") &&
       (!q || `${t.id} ${t.tarea} ${t.nota} ${t.responsable} ${t.frente}`.toLowerCase().includes(q)));
@@ -125,14 +128,15 @@
       ? `<select class="estado-sel" data-id="${t.id}" style="color:${COLOR[t.estado]};background:${FONDO[t.estado]}" aria-label="Estado de ${t.id}">
            ${ESTADOS.map((e) => `<option${e === t.estado ? " selected" : ""}>${e}</option>`).join("")}</select>`
       : `<span class="chip" style="color:${COLOR[t.estado]};background:${FONDO[t.estado]}"><span class="dot" style="background:${COLOR[t.estado]}"></span>${esc(t.estado)}</span>`;
-    const venc = vencida(t) ? `<span class="chip" style="color:#fff;background:${ROJO}">Vencida</span>` : "";
+    const venc = vencida(t) ? `<span class="chip" style="color:#fff;background:${ROJO}">Vencida</span>`
+      : atrasada(t) ? `<span class="chip" style="color:#fff;background:${ROJO}">Atrasada: ${-dias(t.pedido)} días</span>` : "";
     const por = t.marcado_por ? ` · por ${esc(t.marcado_por)}` : "";
-    return `<div class="tarea${hecha ? " hecha" : ""}" style="border-left:4px solid ${COLOR[semaforo(t) === "Avanza" ? "En curso" : semaforo(t) === "Espera o por decidir" ? "Esperando" : semaforo(t)]}">
+    return `<div class="tarea${hecha ? " hecha" : ""}" style="border-left:4px solid ${COLOR[{ "Avanza": "En curso", "Espera o por decidir": "Esperando", "Vencida o atrasada": "Vencida" }[semaforo(t)] || semaforo(t)]}">
       <input type="checkbox" data-id="${t.id}" ${hecha ? "checked" : ""} ${puede ? "" : "disabled"}
         title="${puede ? "Marcar como hecha" : "Entra con la clave del equipo para marcar"}" aria-label="Hecha: ${esc(t.tarea)}">
       <div>
         <div class="txt">${esc(t.tarea)}</div>
-        <div class="meta"><span class="id">${t.id}</span><span>${esc(t.tipo)}</span><span>Fuente: ${esc(t.fuente)}</span><span>Estado al ${fecha(t.fecha_estado)}${por}</span></div>
+        <div class="meta"><span class="id">${t.id}</span><span>${esc(t.tipo)}</span><span>Fuente: ${esc(t.fuente)}</span>${t.pedido ? `<span>Pedida el ${fecha(t.pedido)}</span>` : ""}<span>Estado al ${fecha(t.fecha_estado)}${por}</span></div>
         ${t.nota ? `<div class="nota">${esc(t.nota)}</div>` : ""}
       </div>
       <div class="der"><span class="chip resp">${esc(t.responsable)}</span>${venc}${estado}${venceHTML(t)}</div>
@@ -149,7 +153,7 @@
     $("#sub").textContent = `Última actualización: ${fecha(datos.actualizado)} · reuniones del 23-nov y del 1-dic`;
 
     $("#resumen").innerHTML = [...ESTADOS, "Vencida"].map((e) => {
-      const k = e === "Vencida" ? T.filter(vencida).length : T.filter((t) => t.estado === e).length;
+      const k = e === "Vencida" ? T.filter(enRojo).length : T.filter((t) => t.estado === e).length;
       return `<button class="kpi${filtroEstado === e ? " on" : ""}" data-estado="${e}">
         <div class="n" style="color:${e === "Vencida" && k ? ROJO : "inherit"}">${k}</div><div class="l"><span class="dot" style="background:${COLOR[e]}"></span>${e}</div></button>`;
     }).join("");
