@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Panel de tareas SEO · colombia.com</title>
+<style>
+  :root{
+    --marca:#020f36; --azul:#0298dd; --rojo:#e31926; --ambar:#eca43d; --verde:#16a34a;
+    --fondo:#f4f6fa; --tarjeta:#fff; --texto:#1b2333; --suave:#5b6578; --linea:#e3e7ef;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--fondo);color:var(--texto);font-size:15px;line-height:1.45}
+  header{background:var(--marca);color:#fff;padding:22px 20px 18px}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+  header .wrap{padding:0}
+  h1{margin:0;font-size:22px;font-weight:700;letter-spacing:-.01em}
+  .sub{color:#b9c3dd;font-size:13px;margin-top:4px}
+  .top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+  .btn{border:1px solid #fff3;background:#ffffff14;color:#fff;border-radius:8px;padding:8px 14px;font-size:14px;cursor:pointer}
+  .btn:hover{background:#ffffff26}
+  .btn.claro{background:#fff;color:var(--marca);border-color:var(--linea)}
+  .btn.prim{background:var(--azul);border-color:var(--azul);color:#fff}
+  .avance{margin-top:16px;display:flex;align-items:center;gap:14px}
+  .barra{flex:1;height:12px;background:#ffffff22;border-radius:99px;overflow:hidden}
+  .barra i{display:block;height:100%;background:var(--verde);border-radius:99px;transition:width .4s}
+  .avance b{font-size:26px;font-variant-numeric:tabular-nums}
+  .avance span{color:#b9c3dd;font-size:13px}
+
+  main{padding:18px 0 60px}
+  .resumen{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-bottom:16px}
+  .kpi{background:var(--tarjeta);border:1px solid var(--linea);border-radius:10px;padding:10px 12px;cursor:pointer;text-align:left;font:inherit;color:inherit}
+  .kpi:hover,.kpi.on{border-color:var(--marca)}
+  .kpi.on{box-shadow:inset 0 0 0 1px var(--marca)}
+  .kpi .n{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums}
+  .kpi .l{font-size:12px;color:var(--suave);display:flex;align-items:center;gap:6px}
+  .dot{width:9px;height:9px;border-radius:50%;display:inline-block;flex:none}
+
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px}
+  .card{background:var(--tarjeta);border:1px solid var(--linea);border-radius:12px;padding:14px 16px}
+  .card h2{font-size:14px;margin:0 0 10px;color:var(--marca);text-transform:uppercase;letter-spacing:.04em}
+  .fila-av{display:grid;grid-template-columns:150px 1fr 64px;gap:10px;align-items:center;padding:4px 0;font-size:14px;cursor:pointer;border-radius:6px}
+  .fila-av:hover{background:var(--fondo)}
+  .mini{height:8px;background:var(--linea);border-radius:99px;overflow:hidden;display:flex}
+  .mini i{display:block;height:100%}
+  .fila-av small{color:var(--suave);text-align:right;font-variant-numeric:tabular-nums}
+
+  .urgente{border-left:4px solid var(--rojo)}
+  .urgente ul{margin:0;padding-left:0;list-style:none}
+  .urgente li{padding:5px 0;border-bottom:1px dashed var(--linea);font-size:14px;display:flex;gap:10px;align-items:baseline}
+  .urgente li:last-child{border:0}
+
+  .filtros{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:4px 0 12px}
+  .filtros select,.filtros input[type=search]{font:inherit;font-size:14px;padding:7px 10px;border:1px solid var(--linea);border-radius:8px;background:#fff}
+  .filtros input[type=search]{min-width:220px;flex:1}
+  .filtros label{font-size:14px;color:var(--suave);display:flex;gap:6px;align-items:center}
+
+  .grupo{margin-top:16px}
+  .grupo h3{font-size:16px;margin:0 0 8px;display:flex;align-items:center;gap:10px;color:var(--marca)}
+  .grupo h3 small{font-weight:400;color:var(--suave);font-size:13px}
+  .tarea{background:#fff;border:1px solid var(--linea);border-radius:10px;padding:11px 14px;margin-bottom:6px;display:grid;grid-template-columns:28px 1fr auto;gap:12px;align-items:start}
+  .tarea.hecha{background:#f7fbf8}
+  .tarea.hecha .txt{color:var(--suave);text-decoration:line-through;text-decoration-color:#9aa3b2}
+  .tarea input[type=checkbox]{width:20px;height:20px;margin:2px 0 0;accent-color:var(--verde);cursor:pointer}
+  .tarea input[type=checkbox]:disabled{cursor:not-allowed;opacity:.55}
+  .txt{font-weight:600}
+  .meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12.5px;color:var(--suave);margin-top:4px}
+  .meta .id{font-family:ui-monospace,Menlo,monospace;color:#8a93a5}
+  .nota{font-size:13px;color:#3d4659;margin-top:5px;background:var(--fondo);border-radius:6px;padding:5px 8px}
+  .der{display:flex;flex-direction:column;align-items:flex-end;gap:6px;min-width:150px}
+  .chip{font-size:12px;font-weight:600;border-radius:99px;padding:3px 10px;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+  .resp{background:#eef1f7;color:var(--marca)}
+  .estado-sel{font:inherit;font-size:12.5px;font-weight:600;border-radius:99px;padding:3px 8px;border:1px solid var(--linea);background:#fff}
+  .vence{font-size:12px;color:var(--suave)}
+  .vence.tarde{color:var(--rojo);font-weight:700}
+  .vence.pronto{color:#b26b00;font-weight:600}
+
+  .acuerdos li{margin:6px 0;font-size:14px}
+  .acuerdos small,.cambios small{color:var(--suave)}
+  .cambios ul{list-style:none;padding:0;margin:0}
+  .cambios li{font-size:13.5px;padding:5px 0;border-bottom:1px dashed var(--linea)}
+  .cambios li:last-child{border:0}
+
+  .aviso{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--marca);color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;box-shadow:0 6px 24px #0003;opacity:0;transition:opacity .25s;pointer-events:none;z-index:20}
+  .aviso.ver{opacity:1}
+  .aviso.error{background:var(--rojo)}
+  dialog{border:0;border-radius:14px;padding:22px;max-width:380px;width:92%;box-shadow:0 20px 60px #0004}
+  dialog::backdrop{background:#020f3699}
+  dialog h3{margin:0 0 6px;color:var(--marca)}
+  dialog p{margin:0 0 14px;color:var(--suave);font-size:14px}
+  dialog label{display:block;font-size:13px;font-weight:600;margin:10px 0 4px}
+  dialog input,dialog select{width:100%;font:inherit;padding:9px 10px;border:1px solid var(--linea);border-radius:8px}
+  dialog .acciones{display:flex;gap:8px;justify-content:flex-end;margin-top:18px}
+  .err{color:var(--rojo);font-size:13px;min-height:18px;margin-top:8px}
+  .vacio{color:var(--suave);padding:20px;text-align:center}
+  footer{color:var(--suave);font-size:12.5px;text-align:center;padding:20px}
+  footer a{color:var(--suave)}
+
+  @media (max-width:860px){
+    .resumen{grid-template-columns:repeat(3,1fr)}
+    .grid2{grid-template-columns:1fr}
+    .tarea{grid-template-columns:26px 1fr}
+    .der{grid-column:2;flex-direction:row;flex-wrap:wrap;align-items:center;min-width:0}
+    .fila-av{grid-template-columns:110px 1fr 54px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>Panel de tareas SEO · colombia.com</h1>
+        <div class="sub" id="sub">Cargando…</div>
+      </div>
+      <div id="sesion"></div>
+    </div>
+    <div class="avance">
+      <b id="pct">0 %</b>
+      <div class="barra"><i id="barra" style="width:0"></i></div>
+      <span id="conteo"></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="resumen" id="resumen"></div>
+
+  <div class="card urgente" id="urgente" hidden>
+    <h2>Vencidas y próximos 7 días</h2>
+    <ul id="urg-lista"></ul>
+  </div>
+
+  <div class="grid2" style="margin-top:16px">
+    <div class="card"><h2>Avance por frente</h2><div id="por-frente"></div></div>
+    <div class="card"><h2>Avance por responsable</h2><div id="por-resp"></div></div>
+  </div>
+
+  <div class="filtros">
+    <input type="search" id="q" placeholder="Buscar tarea…" aria-label="Buscar tarea">
+    <select id="f-resp" aria-label="Responsable"></select>
+    <select id="f-frente" aria-label="Frente"></select>
+    <select id="f-tipo" aria-label="Tipo"></select>
+    <label><input type="checkbox" id="f-ocultar"> Ocultar hechas</label>
+  </div>
+
+  <div id="lista"></div>
+
+  <div class="grid2" style="margin-top:22px">
+    <div class="card acuerdos"><h2>Acuerdos de trabajo</h2><ul id="acuerdos"></ul></div>
+    <div class="card cambios"><h2>Últimos cambios</h2><ul id="cambios"><li><small>Cargando…</small></li></ul></div>
+  </div>
+</main>
+
+<footer>
+  Cada cambio queda guardado en <a id="repo-link" href="#" target="_blank" rel="noopener">GitHub</a> con la fecha y quién lo hizo.
+</footer>
+
+<dialog id="dlg">
+  <form method="dialog" id="frm">
+    <h3>Entrar para marcar tareas</h3>
+    <p>Sin entrar, el panel se puede ver pero no cambiar. La clave es la del equipo.</p>
+    <label for="quien">Quién eres</label>
+    <select id="quien" required>
+      <option value="">Elige tu nombre</option>
+      <option>Edwin</option><option>Karen</option><option>Lady</option><option>Willy</option>
+      <option>Enrique</option><option>Alexandra</option><option>Óscar</option>
+    </select>
+    <label for="clave">Clave del equipo</label>
+    <input type="password" id="clave" autocomplete="current-password" required>
+    <div class="err" id="err"></div>
+    <div class="acciones">
+      <button type="button" class="btn claro" id="cancelar">Cancelar</button>
+      <button type="submit" class="btn prim" id="entrar">Entrar</button>
+    </div>
+  </form>
+</dialog>
+
+<div class="aviso" id="aviso"></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
