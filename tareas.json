@@ -101,12 +101,14 @@
       "tarea": "Precisar y enviar el entregable de «la estructura» que quedó pendiente",
       "tipo": "SEO",
       "responsable": "Edwin",
-      "estado": "Por definir",
+      "estado": "Hecho",
       "fuente": "R1DIC 17:27",
-      "fecha_estado": "2026-12-01",
+      "fecha_estado": "2026-12-02",
       "limite": "",
       "nota": "En la transcripción no queda claro de qué estructura se habla. Edwin lo precisa.",
-      "pedido": "2026-12-01"
+      "pedido": "2026-12-01",
+      "estado_previo": "Por definir",
+      "marcado_por": "Edwin"
     },
     {
       "id": "L01",
