@@ -62,12 +62,13 @@
       "tarea": "Revisar que el panel se entienda y decir qué le falta",
       "tipo": "Editorial",
       "responsable": "Karen",
-      "estado": "Pendiente",
+      "estado": "En curso",
       "fuente": "R1DIC 21:17",
-      "fecha_estado": "2026-12-01",
+      "fecha_estado": "2026-12-02",
       "limite": "",
       "nota": "",
-      "pedido": "2026-12-01"
+      "pedido": "2026-12-01",
+      "marcado_por": "Prueba del panel"
     },
     {
       "id": "C03",
