@@ -57,6 +57,10 @@
   .filtros label{font-size:14px;color:var(--suave);display:flex;gap:6px;align-items:center}
 
   .grupo{margin-top:16px}
+  .grupo summary{cursor:pointer;list-style:none}
+  .grupo summary::-webkit-details-marker{display:none}
+  .grupo summary h3::before{content:"▾";font-size:12px;color:var(--suave)}
+  .grupo:not([open]) summary h3::before{content:"▸"}
   .grupo h3{font-size:16px;margin:0 0 8px;display:flex;align-items:center;gap:10px;color:var(--marca)}
   .grupo h3 small{font-weight:400;color:var(--suave);font-size:13px}
   .tarea{background:#fff;border:1px solid var(--linea);border-radius:10px;padding:11px 14px;margin-bottom:6px;display:grid;grid-template-columns:28px 1fr auto;gap:12px;align-items:start}
@@ -151,6 +155,7 @@
     <div class="card acuerdos"><h2>Acuerdos de trabajo</h2><ul id="acuerdos"></ul></div>
     <div class="card cambios"><h2>Últimos cambios</h2><ul id="cambios"><li><small>Cargando…</small></li></ul></div>
   </div>
+  <div class="card acuerdos" style="margin-top:14px"><h2>Descartado o reemplazado (no hacer)</h2><ul id="descartados"></ul></div>
 </main>
 
 <footer>

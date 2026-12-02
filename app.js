@@ -160,9 +160,10 @@
       const todas = T.filter((t) => t.frente === f);
       const h = todas.filter((t) => t.estado === "Hecho").length;
       l.sort((a, b) => (a.estado === "Hecho") - (b.estado === "Hecho") || (a.limite || "9").localeCompare(b.limite || "9"));
-      return `<section class="grupo"><h3>${esc(f)} <small>${h} de ${todas.length} hechas</small></h3>${l.map(tareaHTML).join("")}</section>`;
+      return `<details class="grupo" open><summary><h3>${esc(f)} <small>${h} de ${todas.length} hechas · ${l.length} en vista</small></h3></summary>${l.map(tareaHTML).join("")}</details>`;
     }).join("") || `<div class="vacio">Ninguna tarea con esos filtros.</div>`;
 
+    $("#descartados").innerHTML = (datos.descartados || []).map((a) => `<li>${esc(a.texto)} <small>(${esc(a.fuente)})</small></li>`).join("");
     $("#acuerdos").innerHTML = (datos.acuerdos || []).map((a) => `<li>${esc(a.texto)} <small>(${esc(a.fuente)})</small></li>`).join("");
     pintarSesion();
   }
