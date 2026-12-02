@@ -2,14 +2,20 @@
   "use strict";
   const C = window.PANEL;
   const ESTADOS = ["Pendiente", "En curso", "Esperando", "Propuesta", "Por definir", "Hecho"];
+  // Semáforo: verde = hecho, verde claro = avanza, naranja = pendiente, rojo = vencida sin hacer,
+  // gris = no arranca porque espera a otro o una decisión.
+  const VERDE = "#16a34a", AVANZA = "#6cc58a", NARANJA = "#f08c1a", ROJO = "#e31926", GRIS = "#c5cbd5";
   const COLOR = {
-    "Pendiente": "#eca43d", "En curso": "#0298dd", "Esperando": "#8b5cf6",
-    "Propuesta": "#64748b", "Por definir": "#a3acbb", "Hecho": "#16a34a"
+    "Pendiente": NARANJA, "En curso": AVANZA, "Esperando": "#7b8494",
+    "Propuesta": "#7b8494", "Por definir": "#7b8494", "Hecho": VERDE, "Vencida": ROJO
   };
   const FONDO = {
-    "Pendiente": "#fdf3e3", "En curso": "#e3f3fb", "Esperando": "#efe9fe",
-    "Propuesta": "#eef1f5", "Por definir": "#f1f2f4", "Hecho": "#e5f5ea"
+    "Pendiente": "#fdeedd", "En curso": "#e6f6ea", "Esperando": "#eef0f3",
+    "Propuesta": "#eef0f3", "Por definir": "#eef0f3", "Hecho": "#ddf3e4", "Vencida": "#fde3e5"
   };
+  const SEMAFORO = [
+    ["Hecho", VERDE], ["Avanza", AVANZA], ["Pendiente", NARANJA], ["Vencida", ROJO], ["Espera o por decidir", GRIS]
+  ];
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -30,6 +36,9 @@
     return `${f.getFullYear()}-${String(f.getMonth() + 1).padStart(2, "0")}-${String(f.getDate()).padStart(2, "0")}`;
   };
   const dias = (iso) => Math.round((Date.parse(iso) - Date.parse(hoyISO())) / 864e5);
+  const vencida = (t) => t.estado !== "Hecho" && !!t.limite && dias(t.limite) < 0;
+  const semaforo = (t) => t.estado === "Hecho" ? "Hecho" : vencida(t) ? "Vencida"
+    : t.estado === "En curso" ? "Avanza" : t.estado === "Pendiente" ? "Pendiente" : "Espera o por decidir";
 
   // ---------- datos ----------
   async function cargar() {
@@ -68,7 +77,7 @@
     const r = $("#f-resp").value, fr = $("#f-frente").value, ti = $("#f-tipo").value;
     const ocultar = $("#f-ocultar").checked;
     return datos.tareas.filter((t) =>
-      (!filtroEstado || t.estado === filtroEstado) &&
+      (!filtroEstado || (filtroEstado === "Vencida" ? vencida(t) : t.estado === filtroEstado)) &&
       (!r || t.responsable === r) && (!fr || t.frente === fr) && (!ti || t.tipo === ti) &&
       (!ocultar || t.estado !== "Hecho") &&
       (!q || `${t.id} ${t.tarea} ${t.nota} ${t.responsable} ${t.frente}`.toLowerCase().includes(q)));
@@ -76,16 +85,18 @@
 
   function barraEstados(lista) {
     const n = lista.length || 1;
-    return ESTADOS.map((e) => {
-      const k = lista.filter((t) => t.estado === e).length;
-      return k ? `<i title="${e}: ${k}" style="width:${(k / n) * 100}%;background:${COLOR[e]}"></i>` : "";
+    return SEMAFORO.map(([s, c]) => {
+      const k = lista.filter((t) => semaforo(t) === s).length;
+      return k ? `<i title="${s}: ${k}" style="width:${(k / n) * 100}%;background:${c}"></i>` : "";
     }).join("");
   }
+  const leyenda = () => `<div class="leyenda">${SEMAFORO.map(([s, c]) =>
+    `<span><span class="dot" style="background:${c}"></span>${s}</span>`).join("")}</div>`;
 
   function avancePor(campo, cont, sel) {
     const grupos = [...new Set(datos.tareas.map((t) => t[campo]))];
     grupos.sort((a, b) => datos.tareas.filter((t) => t[campo] === b).length - datos.tareas.filter((t) => t[campo] === a).length);
-    $(cont).innerHTML = grupos.map((g) => {
+    $(cont).innerHTML = leyenda() + grupos.map((g) => {
       const l = datos.tareas.filter((t) => t[campo] === g);
       const h = l.filter((t) => t.estado === "Hecho").length;
       return `<div class="fila-av" data-sel="${sel}" data-val="${esc(g)}" title="Filtrar por ${esc(g)}">
@@ -114,8 +125,9 @@
       ? `<select class="estado-sel" data-id="${t.id}" style="color:${COLOR[t.estado]};background:${FONDO[t.estado]}" aria-label="Estado de ${t.id}">
            ${ESTADOS.map((e) => `<option${e === t.estado ? " selected" : ""}>${e}</option>`).join("")}</select>`
       : `<span class="chip" style="color:${COLOR[t.estado]};background:${FONDO[t.estado]}"><span class="dot" style="background:${COLOR[t.estado]}"></span>${esc(t.estado)}</span>`;
+    const venc = vencida(t) ? `<span class="chip" style="color:#fff;background:${ROJO}">Vencida</span>` : "";
     const por = t.marcado_por ? ` · por ${esc(t.marcado_por)}` : "";
-    return `<div class="tarea${hecha ? " hecha" : ""}">
+    return `<div class="tarea${hecha ? " hecha" : ""}" style="border-left:4px solid ${COLOR[semaforo(t) === "Avanza" ? "En curso" : semaforo(t) === "Espera o por decidir" ? "Esperando" : semaforo(t)]}">
       <input type="checkbox" data-id="${t.id}" ${hecha ? "checked" : ""} ${puede ? "" : "disabled"}
         title="${puede ? "Marcar como hecha" : "Entra con la clave del equipo para marcar"}" aria-label="Hecha: ${esc(t.tarea)}">
       <div>
@@ -123,7 +135,7 @@
         <div class="meta"><span class="id">${t.id}</span><span>${esc(t.tipo)}</span><span>Fuente: ${esc(t.fuente)}</span><span>Estado al ${fecha(t.fecha_estado)}${por}</span></div>
         ${t.nota ? `<div class="nota">${esc(t.nota)}</div>` : ""}
       </div>
-      <div class="der"><span class="chip resp">${esc(t.responsable)}</span>${estado}${venceHTML(t)}</div>
+      <div class="der"><span class="chip resp">${esc(t.responsable)}</span>${venc}${estado}${venceHTML(t)}</div>
     </div>`;
   }
 
@@ -136,10 +148,10 @@
     $("#conteo").textContent = `${hechas} de ${T.length} tareas hechas`;
     $("#sub").textContent = `Última actualización: ${fecha(datos.actualizado)} · reuniones del 23-nov y del 1-dic`;
 
-    $("#resumen").innerHTML = ESTADOS.map((e) => {
-      const k = T.filter((t) => t.estado === e).length;
+    $("#resumen").innerHTML = [...ESTADOS, "Vencida"].map((e) => {
+      const k = e === "Vencida" ? T.filter(vencida).length : T.filter((t) => t.estado === e).length;
       return `<button class="kpi${filtroEstado === e ? " on" : ""}" data-estado="${e}">
-        <div class="n">${k}</div><div class="l"><span class="dot" style="background:${COLOR[e]}"></span>${e}</div></button>`;
+        <div class="n" style="color:${e === "Vencida" && k ? ROJO : "inherit"}">${k}</div><div class="l"><span class="dot" style="background:${COLOR[e]}"></span>${e}</div></button>`;
     }).join("");
 
     const urg = T.filter((t) => t.limite && t.estado !== "Hecho" && dias(t.limite) <= 7).sort((a, b) => a.limite.localeCompare(b.limite));
