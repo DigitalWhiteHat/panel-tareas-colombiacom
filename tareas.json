@@ -64,11 +64,10 @@
       "responsable": "Karen",
       "estado": "Pendiente",
       "fuente": "R1DIC 21:17",
-      "fecha_estado": "2026-12-02",
+      "fecha_estado": "2026-12-01",
       "limite": "",
       "nota": "",
-      "pedido": "2026-12-01",
-      "marcado_por": "Prueba del panel"
+      "pedido": "2026-12-01"
     },
     {
       "id": "C03",
