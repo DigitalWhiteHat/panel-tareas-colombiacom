@@ -155,7 +155,7 @@
     $("#resumen").innerHTML = [...ESTADOS, "Vencida"].map((e) => {
       const k = e === "Vencida" ? T.filter(enRojo).length : T.filter((t) => t.estado === e).length;
       return `<button class="kpi${filtroEstado === e ? " on" : ""}" data-estado="${e}">
-        <div class="n" style="color:${e === "Vencida" && k ? ROJO : "inherit"}">${k}</div><div class="l"><span class="dot" style="background:${COLOR[e]}"></span>${e}</div></button>`;
+        <div class="n" style="color:${e === "Vencida" && k ? ROJO : "inherit"}">${k}</div><div class="l"><span class="dot" style="background:${COLOR[e]}"></span>${e === "Vencida" ? "Vencida o atrasada" : e}</div></button>`;
     }).join("");
 
     const urg = T.filter((t) => t.limite && t.estado !== "Hecho" && dias(t.limite) <= 7).sort((a, b) => a.limite.localeCompare(b.limite));
