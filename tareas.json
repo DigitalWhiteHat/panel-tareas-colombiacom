@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-03",
   "fuentes": {
     "R1DIC": "Reunión Seguimiento SEO, 1-dic-2026 (Edwin y Karen)",
     "R23NOV": "Reunión Seguimiento SEO, 23-nov-2026 (Edwin, Karen y Enrique)",
@@ -62,12 +62,14 @@
       "tarea": "Revisar que el panel se entienda y decir qué le falta",
       "tipo": "Editorial",
       "responsable": "Karen",
-      "estado": "Pendiente",
+      "estado": "Hecho",
       "fuente": "R1DIC 21:17",
-      "fecha_estado": "2026-12-01",
+      "fecha_estado": "2026-12-03",
       "limite": "",
       "nota": "",
-      "pedido": "2026-12-01"
+      "pedido": "2026-12-01",
+      "estado_previo": "Pendiente",
+      "marcado_por": "Edwin"
     },
     {
       "id": "C03",
