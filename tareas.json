@@ -25,7 +25,8 @@
   "SEP21": "Pendientes con Karen, 21-sep-2026",
   "CORR5NOV": "Correcciones en notas publicadas, 5-nov-2026",
   "R4DIC": "Reunión técnica, 4-dic-2026 (Edwin, Karen, Willy, Hendrina y Siri)",
-  "WEB4DIC": "Revisado en el sitio el 4-dic-2026"
+  "WEB4DIC": "Revisado en el sitio el 4-dic-2026",
+  "BENCH4DIC": "Bench de la competencia, medido el 4-dic-2026 por la tarde"
  },
  "acuerdos": [
   {
@@ -1265,7 +1266,7 @@
    "fuente": "CINE23 tarea 4",
    "fecha_estado": "2026-11-23",
    "limite": "",
-   "nota": "Opcional, prioridad baja.",
+   "nota": "Estaba como «opcional, prioridad baja» y la medición del 4-dic lo cambia: las páginas de sala tienen horas impresas (16 en Andino) y no declaran ninguna función. Cine Colombia sí lo hace en su ficha de película, con un evento por función y fecha ISO con hora y zona. Va junto con K26, que arregla el de la página de ciudad y película. Detalle en el anexo del bench.",
    "pedido": "2026-11-23"
   },
   {
@@ -1986,15 +1987,15 @@
   {
    "id": "K26",
    "frente": "Cine",
-   "tarea": "Arreglar el marcado de funciones: un ScreeningEvent por función, con hora y zona",
+   "tarea": "Arreglar el ScreeningEvent de la página de ciudad y película: uno por función, con hora y zona",
    "tipo": "Técnico",
    "responsable": "Willy",
    "estado": "Pendiente",
-   "fuente": "R4DIC",
+   "fuente": "BENCH4DIC",
    "fecha_estado": "2026-12-04",
    "limite": "",
    "pedido": "",
-   "nota": "Medido el 4-dic: la página de ciudad y película declara UN solo ScreeningEvent con las 35 salas dentro y la fecha como 12/4/2026, sin hora y en formato de EE. UU. Las horas ya están impresas en la página pero no aparecen en el marcado. Hay que emitir un evento por función, con fecha y hora en formato ISO con zona, location con la sala y workPresented con la película. Después llevarlo a las paginas de sala, que tienen horas y no declaran ninguna función. Detalle en el anexo del bench.",
+   "nota": "Medido el 4-dic: esa página declara UN solo ScreeningEvent con las 35 salas dentro y startDate \"12/4/2026\", sin hora y en formato de EE. UU. Las 106 horas ya impresas no aparecen en el marcado. Hay que emitir un evento por función con fecha y hora ISO con zona, location con la sala y workPresented con la película. No es tarea de la reunión del 4-dic: sale del bench de esa tarde. Se complementa con K13, que es lo mismo para las páginas de sala.",
    "estado_previo": "",
    "marcado_por": ""
   }
