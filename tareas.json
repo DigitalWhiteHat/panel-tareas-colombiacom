@@ -1838,7 +1838,7 @@
       "fuente": "R4DIC",
       "fecha_estado": "2026-12-04",
       "limite": "2026-12-15",
-      "nota": "El título ya promete horarios. Las horas NO hay que construirlas: la página de ciudad y película ya las sirve por GET en casi todas. Falta imprimirlas arriba y cambiar el botón «Ver Horarios», que es POST y Google no lo sigue, por un enlace. | 4-dic: comprobado que el POST del botón y el GET de la página de ciudad y película devuelven la misma página, hora por hora, con las mismas salas. Confirma que no hay dato que construir.",
+      "nota": "Pedido en la reunion del 4-dic. La propuesta de diseno lo contesta y queda que Edwin la pase. Dato nuevo del 4-dic por la noche que refuerza la prioridad: en la consulta generica de cartelera entramos septimos, y lo que nos gana encima no son las portadas de las cadenas sino sus paginas de cartelera POR CIUDAD, que es exactamente este tipo de pagina. Medido con la SERP real en Semrush, base Colombia. Detalle en piloto-cine/quien-rankea-encima/.",
       "pedido": "2026-12-04"
     },
     {
