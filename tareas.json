@@ -1264,9 +1264,9 @@
       "responsable": "Técnico, por asignar",
       "estado": "Pendiente",
       "fuente": "CINE23 tarea 4",
-      "fecha_estado": "2026-11-23",
+      "fecha_estado": "2026-12-04",
       "limite": "",
-      "nota": "Estaba como «opcional, prioridad baja» y la medición del 4-dic lo cambia: las páginas de sala tienen horas impresas (16 en Andino) y no declaran ninguna función. Cine Colombia sí lo hace en su ficha de película, con un evento por función y fecha ISO con hora y zona. Va junto con K26, que arregla el de la página de ciudad y película. Detalle en el anexo del bench.",
+      "nota": "Estaba como opcional y prioridad baja; la medicion lo cambia. Barridas las 204 paginas de sala enlazadas desde las de ciudad el 4-dic: 183 traen horas impresas (2.750 en total, mediana 13) y NINGUNA de las 204 declara un ScreeningEvent. Ninguna trae tampoco direccion postal ni coordenadas, que es el unico hueco que la competencia nos saca en las tres comparaciones. Y 21 de las 204 no traen ninguna hora, aunque algunas pueden ser auditorios sin funcion ese dia y no un error. Va junto con K26.",
       "pedido": "2026-11-23"
     },
     {
@@ -1877,7 +1877,7 @@
       "fuente": "R4DIC",
       "fecha_estado": "2026-12-04",
       "limite": "",
-      "nota": "Willy lo planteó: al salir de cartelera la URL queda sin horarios. Hay que decidir si se despublica, se redirige o se deja con otro contenido.",
+      "nota": "Willy lo planteo: al salir de cartelera la URL queda sin horarios. Medido el 4-dic por la noche: el mecanismo YA existe y funciona. Cuando la pagina de ciudad y pelicula no tiene funciones su canonical apunta a la ficha de la pelicula, y cuando si las tiene apunta a si misma. Comprobado en 100 paginas de cada grupo, sin una sola excepcion y sin noindex en ninguna. Son 1.114 paginas vacias de un universo de 1.632, todas respondiendo 200. Asi que no hay que inventar el comportamiento: hay que decidir si ese es el que se quiere, o si conviene despublicar, redirigir o poner otro contenido.",
       "pedido": "2026-12-04"
     },
     {
@@ -1890,7 +1890,7 @@
       "fuente": "R4DIC",
       "fecha_estado": "2026-12-04",
       "limite": "2026-12-15",
-      "nota": "Con la plantilla que ya se aplicó en las tres de ciudad. Va con fecha de arranque y dejando fuera un grupo de control, para poder decir después si sirvió.",
+      "nota": "Con la plantilla que ya se aplico en las tres de ciudad. Va con fecha de arranque y dejando fuera un grupo de control, para poder decir despues si sirvio. Dimension real medida el 4-dic por la noche: de las 68 paginas de ciudad, 62 pasan de 60 caracteres y solo 6 caben. De las 204 de sala, 52 pasan. Y de las 1.632 de ciudad y pelicula, 835 pasan, con un maximo de 147 caracteres. La lista completa de esas 835 esta en piloto-cine/verificacion/pares-titulos-largos.csv. Antes se hablaba de 434: esa cifra salia de un conjunto de 527 paginas y no del universo.",
       "pedido": "2026-12-04"
     },
     {
