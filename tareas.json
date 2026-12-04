@@ -1821,11 +1821,11 @@
       "tarea": "Acortar el título de Medellín, que se pasa de la banda medida",
       "tipo": "SEO",
       "responsable": "Willy",
-      "estado": "Pendiente",
+      "estado": "Esperando",
       "fuente": "WEB4DIC",
       "fecha_estado": "2026-12-04",
       "limite": "2026-12-10",
-      "nota": "Bogotá y Cali quedaron dentro; Medellín quedó largo y Search lo corta.",
+      "nota": "La instruccion esta escrita y lista para pasar, en piloto-cine/K16-titulo-medellin.md. Solo Medellin se toca: lo unico que la saca de la banda es el departamento entre parentesis, que ocupa 12 caracteres con el espacio contra 7 de Bogota y 8 de Cali. El titulo no es nuevo: sale de la escalera de plantillas del 3-dic, donde las 68 ciudades ya estaban resueltas y Bogota y Cali marcadas como que ya caben. Ojo con dos cosas: «salas de cine» si esta respaldado porque la pagina enlaza 17 salas distintas, pero «horarios» no, porque la pagina sirve cero horas y las 26 peliculas estan detras de botones POST. El titulo de hoy ya dice «horarios», asi que el cambio no agrega una promesa nueva. Y no esta medido que esto suba el CTR: se pide porque el titulo se corta.",
       "pedido": "2026-12-04"
     },
     {
