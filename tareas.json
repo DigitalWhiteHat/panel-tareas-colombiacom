@@ -1902,7 +1902,7 @@
    "fuente": "R4DIC",
    "fecha_estado": "2026-12-04",
    "limite": "2026-12-04",
-   "nota": "Hecho el 4-dic. Se pidió el HTML crudo de Cineprox, Cine Colombia y Royal Films con agente de Googlebot. Resultado: ninguna de las tres sirve una sola hora en su HTML; las únicas páginas con horas servidas son las nuestras. Informe en piloto-cine/bench-4dic/BENCH-4dic.md.",
+   "nota": "Hecho el 4-dic, y corregido el mismo día. Lo primero que escribí —que ninguna cadena sirve horas en su HTML— es falso para Cine Colombia: medí su cartelera y su teatro, no su ficha de película, que sí las trae. Royal Films y Cineprox sí devuelven cascarones vacíos en todas sus rutas. La comparación elemento por elemento y el orden de lo que conviene tocar van en el anexo piloto-cine/propuesta-diseno-5dic/Cine-anexo-que-tienen-ellos-4dic.pdf",
    "pedido": "2026-12-04"
   },
   {
@@ -1982,6 +1982,21 @@
    "limite": "2026-12-04",
    "nota": "Queda con clave a propósito, no abierto.",
    "pedido": "2026-12-04"
+  },
+  {
+   "id": "K26",
+   "frente": "Cine",
+   "tarea": "Arreglar el marcado de funciones: un ScreeningEvent por función, con hora y zona",
+   "tipo": "Técnico",
+   "responsable": "Willy",
+   "estado": "Pendiente",
+   "fuente": "R4DIC",
+   "fecha_estado": "2026-12-04",
+   "limite": "",
+   "pedido": "",
+   "nota": "Medido el 4-dic: la página de ciudad y película declara UN solo ScreeningEvent con las 35 salas dentro y la fecha como 12/4/2026, sin hora y en formato de EE. UU. Las horas ya están impresas en la página pero no aparecen en el marcado. Hay que emitir un evento por función, con fecha y hora en formato ISO con zona, location con la sala y workPresented con la película. Después llevarlo a las paginas de sala, que tienen horas y no declaran ninguna función. Detalle en el anexo del bench.",
+   "estado_previo": "",
+   "marcado_por": ""
   }
  ],
  "descartados": [
