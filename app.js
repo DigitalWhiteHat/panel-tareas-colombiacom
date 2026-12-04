@@ -121,6 +121,21 @@
     return `<span class="vence ${cls}">${txt}</span>`;
   }
 
+  function comentariosHTML(t) {
+    const lista = Array.isArray(t.comentarios) ? t.comentarios : [];
+    const puede = !!sesion && C.comentarios === true;
+    if (!lista.length && !puede) return "";
+    const items = lista.map((c) =>
+      `<li><b>${esc(c.quien)}</b> <span class="cf">${fecha(c.fecha)}</span><br>${esc(c.texto)}</li>`).join("");
+    return `<div class="coms">
+      ${lista.length ? `<ul>${items}</ul>` : ""}
+      ${puede ? `<form class="com-frm" data-id="${t.id}">
+        <input type="text" maxlength="500" placeholder="Dejar un comentario…" aria-label="Comentario en ${t.id}">
+        <button type="submit">Comentar</button>
+      </form>` : ""}
+    </div>`;
+  }
+
   function tareaHTML(t) {
     const hecha = t.estado === "Hecho";
     const puede = !!sesion;
@@ -138,6 +153,7 @@
         <div class="txt">${esc(t.tarea)}</div>
         <div class="meta"><span class="id">${t.id}</span><span>${esc(t.tipo)}</span><span>Fuente: ${esc(t.fuente)}</span>${t.pedido ? `<span>Pedida el ${fecha(t.pedido)}</span>` : ""}<span>Estado al ${fecha(t.fecha_estado)}${por}</span></div>
         ${t.nota ? `<div class="nota">${esc(t.nota)}</div>` : ""}
+        ${comentariosHTML(t)}
       </div>
       <div class="der"><span class="chip resp">${esc(t.responsable)}</span>${venc}${estado}${venceHTML(t)}</div>
     </div>`;
@@ -226,6 +242,28 @@
     }
   }
 
+  async function comentar(id, texto, frm) {
+    const btn = frm.querySelector("button");
+    btn.disabled = true;
+    try {
+      const r = await fetch(`${C.api}/comentar`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ token: sesion.token, quien: sesion.quien, id, texto })
+      });
+      const j = await r.json().catch(() => ({}));
+      if (r.status === 401) { salir(); throw new Error("La clave ya no es válida. Entra de nuevo."); }
+      if (!r.ok) throw new Error(j.error || `Error ${r.status}`);
+      datos = j.datos;
+      pintar();
+      aviso(`Comentario guardado en ${id}`);
+      cargarCambios();
+    } catch (e) {
+      btn.disabled = false;
+      aviso(`No se guardó el comentario. ${e.message}`, true);
+    }
+  }
+
   function salir() {
     sesion = null;
     localStorage.removeItem("panel-sesion");
@@ -254,6 +292,17 @@
     if (e.target.id === "salir") salir();
     if (e.target.id === "cancelar") $("#dlg").close();
   });
+  document.addEventListener("submit", (e) => {
+    const f = e.target.closest(".com-frm");
+    if (!f || !sesion) return;
+    e.preventDefault();
+    const inp = f.querySelector("input");
+    const txt = inp.value.trim();
+    if (!txt) return;
+    inp.value = "";
+    comentar(f.dataset.id, txt, f);
+  });
+
   $("#frm").addEventListener("submit", async (e) => {
     e.preventDefault();
     const quien = $("#quien").value, clave = $("#clave").value;

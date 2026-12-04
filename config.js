@@ -4,5 +4,9 @@ window.PANEL = {
   repo: "DigitalWhiteHat/panel-tareas-colombiacom",
   rama: "main",
   archivo: "tareas.json",
-  api: "https://panel-tareas-colombiacom.pages.dev/api"
+  api: "https://panel-tareas-colombiacom.pages.dev/api",
+  // Los comentarios necesitan que la función de Cloudflare esté publicada.
+  // Poner en true DESPUÉS de correr, desde api/:
+  //   npx wrangler pages deploy . --project-name=panel-tareas-colombiacom --branch=main
+  comentarios: false
 };

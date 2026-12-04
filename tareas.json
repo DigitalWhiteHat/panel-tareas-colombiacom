@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-04",
   "fuentes": {
     "R1DIC": "Reunión Seguimiento SEO, 1-dic-2026 (Edwin y Karen)",
     "R23NOV": "Reunión Seguimiento SEO, 23-nov-2026 (Edwin, Karen y Enrique)",
@@ -23,7 +23,9 @@
     "PYP": "Ficha de pico y placa, 1-nov, y recomendación del 9-nov-2026",
     "APEX": "Informe de Apex, 16 meses",
     "SEP21": "Pendientes con Karen, 21-sep-2026",
-    "CORR5NOV": "Correcciones en notas publicadas, 5-nov-2026"
+    "CORR5NOV": "Correcciones en notas publicadas, 5-nov-2026",
+    "R4DIC": "Reunión técnica, 4-dic-2026 (Edwin, Karen, Willy, Hendrina y Siri)",
+    "WEB4DIC": "Revisado en el sitio el 4-dic-2026"
   },
   "acuerdos": [
     {
@@ -53,6 +55,14 @@
     {
       "texto": "Antes de cambiar un titular publicado, se consulta con Edwin o con Karen.",
       "fuente": "IA4NOV"
+    },
+    {
+      "texto": "Lo que no se ha decidido hacer no entra como tarea. Las ideas se registran aparte para que no se pierdan.",
+      "fuente": "R4DIC 34:37"
+    },
+    {
+      "texto": "La semana del 7 de diciembre se trabaja en cine, para llegar con los cambios antes del estreno del 16.",
+      "fuente": "R4DIC 29:26"
     }
   ],
   "tareas": [
@@ -369,7 +379,7 @@
       "fuente": "CINE23 · CINE27",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": "Revisado el 2-dic: las tres páginas siguen sin ninguna función con hora.",
+      "nota": "Comprobado el 4-dic: las tres siguen sirviendo cero funciones con hora y cero enlaces a la página de ciudad y película, que sí las trae. El título ya promete horarios y la página no los da.",
       "pedido": "2026-11-23"
     },
     {
@@ -1136,7 +1146,7 @@
       "fuente": "CINE27 acción 7",
       "fecha_estado": "2026-11-27",
       "limite": "",
-      "nota": "Edwin ya envió la recomendación (unificarlos) el 27-nov. Va antes de cambiar los títulos de las 60 ciudades restantes. Ejecuta desarrollo.",
+      "nota": "Edwin envió la recomendación (unificarlas) el 27-nov. El 4-dic se comprobó que las 68 ya apuntan su canónica a /cine/cartelera/: el 301 va en la misma dirección que el sitio ya declara.",
       "pedido": "2026-11-26"
     },
     {
@@ -1149,7 +1159,7 @@
       "fuente": "CINE23 tarea 3 · CINE27",
       "fecha_estado": "2026-12-02",
       "limite": "",
-      "nota": "Revisado el 2-dic: /cine/cartelera/bogota-c3 sigue respondiendo 200.",
+      "nota": "Comprobado el 4-dic: /cine/cartelera/bogota-c3 sigue respondiendo 200. Las 68 ya declaran como canónica /cine/cartelera/, o sea que el sitio mismo dice que son una.",
       "pedido": "2026-11-23"
     },
     {
@@ -1158,12 +1168,14 @@
       "tarea": "Cambiar title y H1 de las páginas de ciudad: «Cartelera de cine en <ciudad> hoy…»",
       "tipo": "Técnico",
       "responsable": "Willy",
-      "estado": "Pendiente",
-      "fuente": "CINE23 tarea 2 · CINE27 acción 3",
-      "fecha_estado": "2026-12-02",
+      "estado": "Hecho",
+      "fuente": "WEB4DIC",
+      "fecha_estado": "2026-12-04",
       "limite": "",
-      "nota": "Primero Bogotá, Cali y Medellín. Revisado el 2-dic: Bogotá sigue con «Teatros y salas de cine en Bogotá». Ojo: el texto exacto del título cambia entre documentos; vale el anexo del 27-nov.",
-      "pedido": "2026-11-23"
+      "nota": "Comprobado el 4-dic con Googlebot: Bogotá, Cali y Medellín ya llevan «Cartelera de cine en <ciudad> hoy: películas y horarios» en title y H1, con canónica propia. Medellín se pasa de la banda de largo; queda en K16.",
+      "pedido": "2026-11-23",
+      "estado_previo": "Pendiente",
+      "marcado_por": "SEO"
     },
     {
       "id": "K07",
@@ -1801,6 +1813,175 @@
       "limite": "2026-12-10",
       "nota": "Edwin marca y la redacción ejecuta.",
       "pedido": "2026-09-21"
+    },
+    {
+      "id": "K16",
+      "frente": "Cine",
+      "tarea": "Acortar el título de Medellín, que se pasa de la banda medida",
+      "tipo": "SEO",
+      "responsable": "Willy",
+      "estado": "Pendiente",
+      "fuente": "WEB4DIC",
+      "fecha_estado": "2026-12-04",
+      "limite": "2026-12-10",
+      "nota": "Bogotá y Cali quedaron dentro; Medellín quedó largo y Search lo corta.",
+      "pedido": "2026-12-04"
+    },
+    {
+      "id": "K17",
+      "frente": "Cine",
+      "tarea": "Imprimir las horas en la página de ciudad y enlazar la página de ciudad y película",
+      "tipo": "Técnico",
+      "responsable": "Willy",
+      "estado": "Pendiente",
+      "fuente": "R4DIC",
+      "fecha_estado": "2026-12-04",
+      "limite": "2026-12-15",
+      "nota": "El título ya promete horarios. Las horas NO hay que construirlas: la página de ciudad y película ya las sirve por GET en casi todas. Falta imprimirlas arriba y cambiar el botón «Ver Horarios», que es POST y Google no lo sigue, por un enlace.",
+      "pedido": "2026-12-04"
+    },
+    {
+      "id": "K18",
+      "frente": "Cine",
+      "tarea": "Resolver con diseño cómo se ven los horarios en Bogotá, Medellín y Cali sin saturar",
+      "tipo": "Técnico",
+      "responsable": "Lady y Willy",
+      "estado": "Pendiente",
+      "fuente": "R4DIC",
+      "fecha_estado": "2026-12-04",
+      "limite": "2026-12-15",
+      "nota": "Acordeones u otra forma plegada, pero los horarios tienen que estar en el HTML servido. El corte por película y ciudad ya evita la saturación: esa página existe y trae las horas de una sola película.",
+      "pedido": "2026-12-04"
+    },
+    {
+      "id": "K19",
+      "frente": "Cine",
+      "tarea": "Llevar los horarios por ciudad a la página de película",
+      "tipo": "Técnico",
+      "responsable": "Lady y Willy",
+      "estado": "Pendiente",
+      "fuente": "R4DIC",
+      "fecha_estado": "2026-12-04",
+      "limite": "2026-12-15",
+      "nota": "Willy: el lector entra por la película. Arrancar por las ciudades que más tráfico dan, no por las 63.",
+      "pedido": "2026-12-04"
+    },
+    {
+      "id": "K20",
+      "frente": "Cine",
+      "tarea": "Decidir qué pasa con la página de película cuando sale de cartelera",
+      "tipo": "Técnico",
+      "responsable": "Willy",
+      "estado": "Por definir",
+      "fuente": "R4DIC",
+      "fecha_estado": "2026-12-04",
+      "limite": "",
+      "nota": "Willy lo planteó: al salir de cartelera la URL queda sin horarios. Hay que decidir si se despublica, se redirige o se deja con otro contenido.",
+      "pedido": "2026-12-04"
+    },
+    {
+      "id": "K21",
+      "frente": "Cine",
+      "tarea": "Expandir el título y la descripción nuevos al resto de carteleras y salas",
+      "tipo": "SEO",
+      "responsable": "Willy",
+      "estado": "Pendiente",
+      "fuente": "R4DIC",
+      "fecha_estado": "2026-12-04",
+      "limite": "2026-12-15",
+      "nota": "Con la plantilla que ya se aplicó en las tres de ciudad. Va con fecha de arranque y dejando fuera un grupo de control, para poder decir después si sirvió.",
+      "pedido": "2026-12-04"
+    },
+    {
+      "id": "K22",
+      "frente": "Cine",
+      "tarea": "Bench de la competencia: qué trae su HTML que el nuestro no",
+      "tipo": "SEO",
+      "responsable": "Edwin",
+      "estado": "En curso",
+      "fuente": "R4DIC",
+      "fecha_estado": "2026-12-04",
+      "limite": "2026-12-04",
+      "nota": "Cineprox primero, después Cine Colombia y Royal Films. Sale de ahí la propuesta de diseño.",
+      "pedido": "2026-12-04"
+    },
+    {
+      "id": "K23",
+      "frente": "Cine",
+      "tarea": "Pasar la propuesta de diseño de la página de ciudad y de la de película",
+      "tipo": "SEO",
+      "responsable": "Edwin",
+      "estado": "Pendiente",
+      "fuente": "R4DIC",
+      "fecha_estado": "2026-12-04",
+      "limite": "2026-12-05",
+      "nota": "Queda de pasarla mañana por el grupo para que la revisen el lunes 7.",
+      "pedido": "2026-12-04"
+    },
+    {
+      "id": "K24",
+      "frente": "Cine",
+      "tarea": "Pedir indexación manual de cada película nueva el día que entra",
+      "tipo": "SEO",
+      "responsable": "Edwin",
+      "estado": "Pendiente",
+      "fuente": "R4DIC",
+      "fecha_estado": "2026-12-04",
+      "limite": "",
+      "nota": "Hay retraso de indexación y a los tres días ya se perdió lo bueno. Diario mientras dure la temporada.",
+      "pedido": "2026-12-04"
+    },
+    {
+      "id": "K25",
+      "frente": "Cine",
+      "tarea": "Validar el slug de la URL de ciudad o redirigir con 301",
+      "tipo": "Técnico",
+      "responsable": "Willy",
+      "estado": "Pendiente",
+      "fuente": "WEB4DIC",
+      "fecha_estado": "2026-12-04",
+      "limite": "",
+      "nota": "Comprobado el 4-dic: /cine/esto-no-existe-c5 responde 200 con el contenido de Cali, y /cine/cali-c11 responde 200 con el de Palmira. Solo manda el número. En las salas ya se arregló (K14); en ciudades no. La canónica sí apunta bien, así que el daño es menor, pero son URLs infinitas que responden 200.",
+      "pedido": "2026-12-04"
+    },
+    {
+      "id": "C07",
+      "frente": "Coordinación",
+      "tarea": "Separar en el panel las ideas de las tareas y registrarlas aparte",
+      "tipo": "Editorial",
+      "responsable": "Edwin",
+      "estado": "En curso",
+      "fuente": "R4DIC",
+      "fecha_estado": "2026-12-04",
+      "limite": "2026-12-04",
+      "nota": "Karen: lo que no se ha decidido hacer no puede ir como tarea, porque entierra lo que sí está pendiente. Willy: que las ideas queden registradas en otro lado para no perderlas.",
+      "pedido": "2026-12-04"
+    },
+    {
+      "id": "C08",
+      "frente": "Coordinación",
+      "tarea": "Agregar comentarios a cada tarea del panel",
+      "tipo": "Técnico",
+      "responsable": "Edwin",
+      "estado": "En curso",
+      "fuente": "R4DIC",
+      "fecha_estado": "2026-12-04",
+      "limite": "2026-12-04",
+      "nota": "Willy lo pidió para poder dejar nota en la suya.",
+      "pedido": "2026-12-04"
+    },
+    {
+      "id": "C09",
+      "frente": "Coordinación",
+      "tarea": "Pasar el enlace del panel con la clave por el grupo técnico",
+      "tipo": "Editorial",
+      "responsable": "Edwin",
+      "estado": "Pendiente",
+      "fuente": "R4DIC",
+      "fecha_estado": "2026-12-04",
+      "limite": "2026-12-04",
+      "nota": "Queda con clave a propósito, no abierto.",
+      "pedido": "2026-12-04"
     }
   ],
   "descartados": [

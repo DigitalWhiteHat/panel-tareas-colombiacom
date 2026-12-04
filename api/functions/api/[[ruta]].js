@@ -106,6 +106,42 @@ async function marcar(req, env, cuerpo) {
   return json(req, { error: "Hubo cambios al mismo tiempo. Intenta otra vez." }, 409);
 }
 
+async function comentar(req, env, cuerpo) {
+  const { id } = cuerpo;
+  const quien = String(cuerpo.quien || "").replace(/[^\p{L} .-]/gu, "").trim().slice(0, 30);
+  const texto = String(cuerpo.texto || "").replace(/\s+/g, " ").trim().slice(0, 500);
+  if (!/^[A-Z]\d{2}$/.test(String(id))) return json(req, { error: "Tarea no válida." }, 400);
+  if (!quien) return json(req, { error: "Falta quién comenta." }, 400);
+  if (!texto) return json(req, { error: "El comentario está vacío." }, 400);
+
+  for (let intento = 0; intento < 3; intento++) {
+    const r = await gh(env, `contents/${ARCHIVO}?ref=${RAMA}`);
+    if (!r.ok) return json(req, { error: `GitHub no respondió (${r.status}).` }, 502);
+    const actual = await r.json();
+    const datos = JSON.parse(b64aTexto(actual.content));
+    const t = datos.tareas.find((x) => x.id === id);
+    if (!t) return json(req, { error: "Esa tarea no existe." }, 404);
+
+    if (!Array.isArray(t.comentarios)) t.comentarios = [];
+    t.comentarios.push({ quien, texto, fecha: hoyBogota() });
+    if (t.comentarios.length > 20) t.comentarios = t.comentarios.slice(-20);
+    datos.actualizado = hoyBogota();
+
+    const put = await gh(env, `contents/${ARCHIVO}`, {
+      method: "PUT",
+      body: JSON.stringify({
+        message: `${quien} comenta ${id}\n\n${texto}`,
+        content: textoAB64(JSON.stringify(datos, null, 2) + "\n"),
+        sha: actual.sha,
+        branch: RAMA
+      })
+    });
+    if (put.ok) return json(req, { datos });
+    if (put.status !== 409 && put.status !== 422) return json(req, { error: `GitHub no guardó (${put.status}).` }, 502);
+  }
+  return json(req, { error: "Hubo cambios al mismo tiempo. Intenta otra vez." }, 409);
+}
+
 export async function onRequest({ request: req, env, params }) {
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(req) });
   if (!env.CLAVE_EQUIPO || !env.GITHUB_TOKEN) return json(req, { error: "El guardado todavía no está activado." }, 503);
@@ -122,6 +158,10 @@ export async function onRequest({ request: req, env, params }) {
   if (ruta === "marcar") {
     if (!iguales(cuerpo.token, await tokenEsperado(env))) return json(req, { error: "Sesión no válida." }, 401);
     return marcar(req, env, cuerpo);
+  }
+  if (ruta === "comentar") {
+    if (!iguales(cuerpo.token, await tokenEsperado(env))) return json(req, { error: "Sesión no válida." }, 401);
+    return comentar(req, env, cuerpo);
   }
   return json(req, { error: "No existe." }, 404);
 }
