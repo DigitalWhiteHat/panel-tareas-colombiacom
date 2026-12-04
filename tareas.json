@@ -1837,7 +1837,7 @@
    "fuente": "R4DIC",
    "fecha_estado": "2026-12-04",
    "limite": "2026-12-15",
-   "nota": "El título ya promete horarios. Las horas NO hay que construirlas: la página de ciudad y película ya las sirve por GET en casi todas. Falta imprimirlas arriba y cambiar el botón «Ver Horarios», que es POST y Google no lo sigue, por un enlace. | 4-dic: comprobado que el POST del botón y el GET de la página de ciudad y película devuelven la misma página, hora por hora. No hay que construir el dato. Detalle y regla de saturación en la propuesta de diseño (K23).",
+   "nota": "El título ya promete horarios. Las horas NO hay que construirlas: la página de ciudad y película ya las sirve por GET en casi todas. Falta imprimirlas arriba y cambiar el botón «Ver Horarios», que es POST y Google no lo sigue, por un enlace. | 4-dic: comprobado que el POST del botón y el GET de la página de ciudad y película devuelven la misma página, hora por hora, con las mismas salas. Confirma que no hay dato que construir.",
    "pedido": "2026-12-04"
   },
   {
@@ -1850,7 +1850,7 @@
    "fuente": "R4DIC",
    "fecha_estado": "2026-12-04",
    "limite": "2026-12-15",
-   "nota": "Acordeones u otra forma plegada, pero los horarios tienen que estar en el HTML servido. El corte por película y ciudad ya evita la saturación: esa página existe y trae las horas de una sola película. | 4-dic: la propuesta de diseño (K23) trae una regla medida: tope de seis horas por tarjeta y enlace al resto. Con ese tope, lo impreso baja de 1.678 a 278 entre las tres ciudades. Falta la revisión de diseño.",
+   "nota": "Acordeones u otra forma plegada, pero los horarios tienen que estar en el HTML servido. El corte por película y ciudad ya evita la saturación: esa página existe y trae las horas de una sola película. | 4-dic: medido lo que pesa cada forma de plegarlo en la página de Bogotá, para poder elegir. La propuesta (K23) recomienda el acordeón con marcado ligero, que deja todas las horas en el HTML como se pidió aquí. Lo decide diseño con desarrollo.",
    "pedido": "2026-12-04"
   },
   {
@@ -1863,7 +1863,7 @@
    "fuente": "R4DIC",
    "fecha_estado": "2026-12-04",
    "limite": "2026-12-15",
-   "nota": "Willy: el lector entra por la película. Arrancar por las ciudades que más tráfico dan, no por las 63. | 4-dic: medido que la página de película enlaza 68 ciudades y las 68 van a una página sin horas; sus 68 páginas por ciudad responden y 61 traen horas. Ojo: cambiarlo durante el piloto contamina el control de 52 ciudades. Dos fases propuestas en K23.",
+   "nota": "Willy: el lector entra por la película. Arrancar por las ciudades que más tráfico dan, no por las 63. | 4-dic: medido que la página de película enlaza 68 ciudades y las 68 van a una página sin horas; sus páginas por ciudad sí responden y la mayoría trae horas. La propuesta (K23) sugiere arrancar por las ciudades grandes, como se indicó aquí, y añadir el enlace sin quitar el que ya existe. Ojo: hacerlo durante el piloto afecta a las ciudades de control.",
    "pedido": "2026-12-04"
   },
   {
@@ -1911,11 +1911,11 @@
    "tarea": "Pasar la propuesta de diseño de la página de ciudad y de la de película",
    "tipo": "SEO",
    "responsable": "Edwin",
-   "estado": "Hecho",
+   "estado": "En curso",
    "fuente": "R4DIC",
    "fecha_estado": "2026-12-04",
    "limite": "2026-12-05",
-   "nota": "Hecho el 4-dic: documento de 9 páginas con capturas a ancho de móvil, la regla de cuántas horas van en la tarjeta, qué hacer cuando no hay funciones, el marcado que ya existe en el portal y las 26 películas una por una. Queda por revisar con diseño. piloto-cine/propuesta-diseno-5dic/Cine-propuesta-diseno-4dic.pdf",
+   "nota": "4-dic: documento listo y entregado a Edwin para que lo revise y lo pase: capturas a ancho de móvil, tres formas de plegar los horarios con lo que pesa cada una, qué hacer cuando no hay funciones y las 26 películas una por una. Queda pasarlo a diseño y desarrollo. piloto-cine/propuesta-diseno-5dic/Cine-propuesta-diseno-4dic.pdf",
    "pedido": "2026-12-04"
   },
   {
