@@ -1277,9 +1277,9 @@
    "responsable": "Willy",
    "estado": "Hecho",
    "fuente": "Documento estratégico de cine",
-   "fecha_estado": "2026-12-02",
+   "fecha_estado": "2026-12-04",
    "limite": "",
-   "nota": "Revisado el 2-dic: /cine/esto-es-un-invento-s3 redirige a la sala correcta.",
+   "nota": "Revisado el 2-dic: /cine/esto-es-un-invento-s3 redirige a la sala correcta. | 4-dic noche: reprobado con 7 slugs inventados, los 7 devuelven 301. En el grupo quedo dicho que estaban en 302: ya no.",
    "pedido": "2026-11-24"
   },
   {
@@ -1838,7 +1838,7 @@
    "fuente": "R4DIC",
    "fecha_estado": "2026-12-04",
    "limite": "2026-12-15",
-   "nota": "Pedido en la reunion del 4-dic. La propuesta de diseno lo contesta y queda que Edwin la pase. Dato nuevo del 4-dic por la noche que refuerza la prioridad: en la consulta generica de cartelera entramos septimos, y lo que nos gana encima no son las portadas de las cadenas sino sus paginas de cartelera POR CIUDAD, que es exactamente este tipo de pagina. Medido con la SERP real en Semrush, base Colombia. Detalle en piloto-cine/quien-rankea-encima/.",
+   "nota": "Pedido en la reunion del 4-dic. La propuesta de diseno lo contesta y queda que Edwin la pase. Dato nuevo del 4-dic por la noche que refuerza la prioridad: en la consulta generica de cartelera entramos septimos, y lo que nos gana encima no son las portadas de las cadenas sino sus paginas de cartelera POR CIUDAD, que es exactamente este tipo de pagina. Medido con la SERP real en Semrush, base Colombia. Detalle en piloto-cine/quien-rankea-encima/. | 4-dic noche: medidas las 68 paginas en una sola pasada. 473 botones de pelicula; 463 llevan a una pagina con horas y 10 a una donde las funciones de hoy ya pasaron. Ninguno lleva a una pagina inexistente. El wireframe define los cuatro estados que hay que dibujar.",
    "pedido": "2026-12-04"
   },
   {
@@ -1851,7 +1851,7 @@
    "fuente": "R4DIC",
    "fecha_estado": "2026-12-04",
    "limite": "2026-12-15",
-   "nota": "Acordeones u otra forma plegada, pero los horarios tienen que estar en el HTML servido. El corte por película y ciudad ya evita la saturación: esa página existe y trae las horas de una sola película. | 4-dic: medido lo que pesa cada forma de plegarlo en la página de Bogotá, para poder elegir. La propuesta (K23) recomienda el acordeón con marcado ligero, que deja todas las horas en el HTML como se pidió aquí. Lo decide diseño con desarrollo.",
+   "nota": "Acordeones u otra forma plegada, pero los horarios tienen que estar en el HTML servido. El corte por película y ciudad ya evita la saturación: esa página existe y trae las horas de una sola película. | 4-dic: medido lo que pesa cada forma de plegarlo en la página de Bogotá, para poder elegir. La propuesta (K23) recomienda el acordeón con marcado ligero, que deja todas las horas en el HTML como se pidió aquí. Lo decide diseño con desarrollo. | 4-dic noche: wireframe listo. Dibuja las tres formas de plegar una al lado de la otra y recomienda el acordeon con marcado ligero, que es la unica de las ligeras que deja TODAS las horas en el HTML. Ojo: el documento de implementacion dibujaba el tope de seis, que es la opcion descartada; ya se corrigio. Willy dijo en la reunion que Lady ya tiene un diseno previo de los horarios: hay que pedirlo y contrastar antes de que alguien trabaje de mas.",
    "pedido": "2026-12-04"
   },
   {
@@ -1877,7 +1877,7 @@
    "fuente": "R4DIC",
    "fecha_estado": "2026-12-04",
    "limite": "",
-   "nota": "Willy lo planteo: al salir de cartelera la URL queda sin horarios. Medido el 4-dic por la noche: el mecanismo YA existe y funciona. Cuando la pagina de ciudad y pelicula no tiene funciones su canonical apunta a la ficha de la pelicula, y cuando si las tiene apunta a si misma. Comprobado en 100 paginas de cada grupo, sin una sola excepcion y sin noindex en ninguna. Son 1.114 paginas vacias de un universo de 1.632, todas respondiendo 200. Asi que no hay que inventar el comportamiento: hay que decidir si ese es el que se quiere, o si conviene despublicar, redirigir o poner otro contenido.",
+   "nota": "Willy lo planteo: al salir de cartelera la URL queda sin horarios. Medido el 4-dic por la noche: el mecanismo YA existe y funciona. Cuando la pagina de ciudad y pelicula no tiene funciones su canonical apunta a la ficha de la pelicula, y cuando si las tiene apunta a si misma. Comprobado en 100 paginas de cada grupo, sin una sola excepcion y sin noindex en ninguna. Son 1.114 paginas vacias de un universo de 1.632, todas respondiendo 200. Asi que no hay que inventar el comportamiento: hay que decidir si ese es el que se quiere, o si conviene despublicar, redirigir o poner otro contenido. | CORRECCION del 4-dic noche: el mecanismo no es una canonica condicional, es una REDIRECCION 302 a la ficha. El barrido anterior seguia redirecciones sin avisar. Comprobado sin seguirlas en dos muestras de 40: con funciones 200 las 40, sin funciones 302 a la ficha las 40. Una redireccion temporal es lo que corresponde si la pelicula puede volver, asi que el comportamiento ya esta bien.",
    "pedido": "2026-12-04"
   },
   {
@@ -1890,7 +1890,7 @@
    "fuente": "R4DIC",
    "fecha_estado": "2026-12-04",
    "limite": "2026-12-15",
-   "nota": "Con la plantilla que ya se aplico en las tres de ciudad. Va con fecha de arranque y dejando fuera un grupo de control, para poder decir despues si sirvio. Dimension real medida el 4-dic por la noche: de las 68 paginas de ciudad, 62 pasan de 60 caracteres y solo 6 caben. De las 204 de sala, 52 pasan. Y de las 1.632 de ciudad y pelicula, 835 pasan, con un maximo de 147 caracteres. La lista completa de esas 835 esta en piloto-cine/verificacion/pares-titulos-largos.csv. Antes se hablaba de 434: esa cifra salia de un conjunto de 527 paginas y no del universo.",
+   "nota": "Con la plantilla que ya se aplico en las tres de ciudad. Va con fecha de arranque y dejando fuera un grupo de control, para poder decir despues si sirvio. Dimension real medida el 4-dic por la noche: de las 68 paginas de ciudad, 62 pasan de 60 caracteres y solo 6 caben. De las 204 de sala, 52 pasan. Y de las 1.632 de ciudad y pelicula, 835 pasan, con un maximo de 147 caracteres. La lista completa de esas 835 esta en piloto-cine/verificacion/pares-titulos-largos.csv. Antes se hablaba de 434: esa cifra salia de un conjunto de 527 paginas y no del universo. | 4-dic noche: la cifra de titulos largos de ciudad y pelicula se corrige. Eran 835 de 1.632 contando redirecciones; sobre las 473 paginas reales son 438, con mediana 82 y maximo 147.",
    "pedido": "2026-12-04"
   },
   {
@@ -1916,7 +1916,7 @@
    "fuente": "R4DIC",
    "fecha_estado": "2026-12-04",
    "limite": "2026-12-05",
-   "nota": "4-dic: documento listo y entregado a Edwin para que lo revise y lo pase: capturas a ancho de movil, tres formas de plegar los horarios con lo que pesa cada una, que hacer cuando no hay funciones y las 26 peliculas una por una. | 4-dic noche: se le agrego la seccion 10 con lo medido despues de armarlo, que le cambia el tamano y el orden a la peticion: el universo de paginas de ciudad y pelicula son 1.632 y no 527, con 1.114 vacias; lo de K20 ya esta resuelto por el sitio y solo hay que decidirlo; las 204 salas imprimen horas y ninguna las marca; y el cambio de titulos toca las paginas que traen el volumen, asi que va con grupo de control. Son 11 paginas. | 4-dic noche: va con un segundo documento, 'Como se implementa, paso a paso' (piloto-cine/propuesta-diseno-5dic/Cine-como-se-implementa-4dic.pdf, 5 paginas), pedido por Edwin para poder explicarlo sin saber de codigo: el boton senalado sobre la captura de la pagina real, el formulario de hoy y el enlace que iria en su lugar copiados tal cual del HTML servido, de donde sale cada trozo de la URL nueva, el ScreeningEvent de hoy contra como deberia quedar, y tres comprobaciones que puede hacer cualquiera. Queda pasarlo a diseno y desarrollo. piloto-cine/propuesta-diseno-5dic/Cine-propuesta-diseno-4dic.pdf",
+   "nota": "4-dic: documento listo y entregado a Edwin para que lo revise y lo pase: capturas a ancho de movil, tres formas de plegar los horarios con lo que pesa cada una, que hacer cuando no hay funciones y las 26 peliculas una por una. | 4-dic noche: se le agrego la seccion 10 con lo medido despues de armarlo, que le cambia el tamano y el orden a la peticion: el universo de paginas de ciudad y pelicula son 1.632 y no 527, con 1.114 vacias; lo de K20 ya esta resuelto por el sitio y solo hay que decidirlo; las 204 salas imprimen horas y ninguna las marca; y el cambio de titulos toca las paginas que traen el volumen, asi que va con grupo de control. Son 11 paginas. | 4-dic noche: va con un segundo documento, 'Como se implementa, paso a paso' (piloto-cine/propuesta-diseno-5dic/Cine-como-se-implementa-4dic.pdf, 5 paginas), pedido por Edwin para poder explicarlo sin saber de codigo: el boton senalado sobre la captura de la pagina real, el formulario de hoy y el enlace que iria en su lugar copiados tal cual del HTML servido, de donde sale cada trozo de la URL nueva, el ScreeningEvent de hoy contra como deberia quedar, y tres comprobaciones que puede hacer cualquiera. Queda pasarlo a diseno y desarrollo. piloto-cine/propuesta-diseno-5dic/Cine-propuesta-diseno-4dic.pdf | 4-dic noche: se suma el wireframe de la pagina de ciudad, 8 paginas. Los tres documentos quedaron en enviar-grupo-tecnico-4dic con su orden de lectura y los dos borradores de mensaje. Falta que Edwin los pase.",
    "pedido": "2026-12-04"
   },
   {
